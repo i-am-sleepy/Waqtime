@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -23,6 +24,7 @@ import androidx.compose.ui.tooling.preview.Devices
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.github.meypod.al_azan.R
+import com.github.meypod.al_azan.core.domain.model.calculation.BangladeshProfile
 import com.github.meypod.al_azan.core.domain.model.lunar.SupportedLunarCalendars
 import com.github.meypod.al_azan.core.domain.model.lunar.i18n
 import com.github.meypod.al_azan.core.presentation.AlAzanThemePreview
@@ -77,7 +79,9 @@ fun CalculationSettingsScreen(
                     selectedKey = uiState.calculationParameters?.method?.name,
                     selectedLabelOverride = uiState.calculationParameters?.let { params ->
                         val name = params.method.i18n(resources)
-                        if (params.isMethodModified()) {
+                        if (BangladeshProfile.matches(params)) {
+                            stringResource(R.string.calc_profile_bangladesh)
+                        } else if (params.isMethodModified()) {
                             stringResource(R.string.calculation_method_modified, name)
                         } else {
                             name
@@ -100,6 +104,20 @@ fun CalculationSettingsScreen(
 
                         else -> null
                     },
+                )
+
+                OutlinedButton(
+                    onClick = {
+                        onAction(CalculationSettingsUiAction.OnCalculationMethodParamsEdited(BangladeshProfile.parameters))
+                    },
+                    enabled = !BangladeshProfile.matches(uiState.calculationParameters),
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text(stringResource(R.string.calc_profile_bangladesh_use))
+                }
+                Text(
+                    stringResource(R.string.calc_profile_bangladesh_note),
+                    style = MaterialTheme.typography.bodySmall,
                 )
 
                 var editingParams by remember { mutableStateOf(false) }

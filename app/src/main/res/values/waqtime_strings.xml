@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="calc_profile_bangladesh">Bangladesh (Islamic Foundation)</string>
+    <string name="calc_profile_bangladesh_use">Use Bangladesh (Islamic Foundation) settings</string>
+    <string name="calc_profile_bangladesh_note">Fajr 17.5°, Hanafi Asr, Maghrib 2 minutes after sunset. Fajr and Iftar were checked against the official Ramadan 2026 timetable; Dhuhr and Isha are provisional, so compare them with your local mosque.</string>
+</resources>
