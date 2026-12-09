@@ -44,9 +44,10 @@ jobs:
           if-no-files-found: ignore
 
       - name: Build release APK
+        shell: bash
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon :app:assembleRelease --stacktrace
+          ./gradlew --no-daemon :app:assembleRelease --stacktrace 2>&1 | tee build.log
 
       - name: Sign APK (test key, for side-loading only)
         run: |
@@ -76,3 +77,14 @@ jobs:
           gh release create latest "$APK_FILE" --prerelease \
             --title "Latest build (${GITHUB_SHA::7})" \
             --notes "Automatic build of commit ${GITHUB_SHA::7}. Signed with a public test key: for personal side-loading only."
+
+      - name: Publish logs
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view logs >/dev/null 2>&1 || gh release create logs --prerelease --title "Build logs" --notes "Latest build logs, replaced on every build."
+          files=""
+          for f in test.log build.log; do [ -f "$f" ] && files="$files $f"; done
+          if [ -n "$files" ]; then gh release upload logs $files --clobber; fi
