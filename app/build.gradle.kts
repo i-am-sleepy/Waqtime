@@ -13,12 +13,12 @@ android {
     compileSdk { version = release(37) }
 
     defaultConfig {
-        applicationId = "com.github.meypod.al_azan"
+        applicationId = "io.github.i_am_sleepy.waqtime"
         minSdk = 26
         compileSdk = 37
         targetSdk = 36
-        versionCode = 98
-        versionName = "2.4.1"
+        versionCode = 1
+        versionName = "0.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

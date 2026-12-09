@@ -3,7 +3,7 @@
     <!-- ============================================================
          Shared / common UI  (core/presentation/components)
          ============================================================ -->
-    <string name="app_name">Ezan-Uygulama</string>
+    <string name="app_name">Waqtime</string>
     <string name="cancel">İptal</string>
     <string name="confirm">Onayla</string>
     <string name="close">Kapat</string>
