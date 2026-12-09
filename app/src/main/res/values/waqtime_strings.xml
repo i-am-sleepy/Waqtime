@@ -3,4 +3,8 @@
     <string name="calc_profile_bangladesh">Bangladesh (Islamic Foundation)</string>
     <string name="calc_profile_bangladesh_use">Use Bangladesh (Islamic Foundation) settings</string>
     <string name="calc_profile_bangladesh_note">Fajr 17.5°, Hanafi Asr, Maghrib 2 minutes after sunset. Fajr and Iftar were checked against the official Ramadan 2026 timetable; Dhuhr and Isha are provisional, so compare them with your local mosque.</string>
+    <string name="sahri_ends">Sahri ends</string>
+    <string name="iftar">Iftar</string>
+    <string name="sahri_ends_in">Sahri ends in %1$s</string>
+    <string name="iftar_in">Iftar in %1$s</string>
 </resources>
