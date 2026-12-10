@@ -7,4 +7,9 @@
     <string name="iftar">Iftar</string>
     <string name="sahri_ends_in">Sahri ends in %1$s</string>
     <string name="iftar_in">Iftar in %1$s</string>
+    <string name="forbidden_times_title">Forbidden prayer times</string>
+    <string name="forbidden_morning">Sunrise</string>
+    <string name="forbidden_noon">Midday (zawal)</string>
+    <string name="forbidden_evening">Sunset</string>
+    <string name="forbidden_ongoing">now</string>
 </resources>

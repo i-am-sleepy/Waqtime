@@ -17,3 +17,8 @@ Waqtime is built on **[Al-Azan](https://github.com/meypod/al-azan-compose)** by 
 contributors, and uses the [Adhan](https://github.com/batoulapps/adhan-kotlin) calculation
 library (MIT). The project is licensed under **AGPL-3.0**; see `LICENSE`. Al-Azan's original
 copyright notices and third-party licences are kept in this repository.
+
+## Data credits
+
+- Bangladesh division, district and upazila names and coordinates: [bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode) by Nuhil Mehdy (MIT). Licence text in `third_party/`.
+- Official Ramadan 2026 Islamic Foundation Bangladesh timetable figures are used only as a test reference to calibrate the Bangladesh profile; they are not shipped in the app.

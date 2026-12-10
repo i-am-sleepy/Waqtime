@@ -8,6 +8,7 @@ import com.github.meypod.al_azan.core.domain.model.adhan.ShariaTimesResult
 import com.github.meypod.al_azan.core.domain.model.adhan.timesOrNull
 import com.github.meypod.al_azan.core.domain.model.alarm.AlarmSettings
 import com.github.meypod.al_azan.core.domain.model.alarm.SkippedAlarm
+import com.github.meypod.al_azan.core.domain.model.calculation.BangladeshProfile
 import com.github.meypod.al_azan.core.domain.model.settings.Settings
 import com.github.meypod.al_azan.core.domain.repository.AlarmRepository
 import com.github.meypod.al_azan.core.domain.repository.AlarmSettingsRepository
@@ -77,11 +78,35 @@ class HomeViewModel
     private var latestSettings: Settings? = null
 
     init {
+        applyBangladeshProfileForNewBangladeshUsers()
         collectTimeTick()
         collectSystemChange()
         collectCurrentInstant()
         collectViewingInstant()
         viewModelScope.launch { settingsRepository.data.collect { latestSettings = it } }
+    }
+
+    /**
+     * First-run convenience: when no calculation method has been chosen yet and the selected location
+     * is in Bangladesh, use the Bangladesh (Islamic Foundation) profile. A method the user already
+     * chose is never replaced.
+     */
+    private fun applyBangladeshProfileForNewBangladeshUsers() {
+        viewModelScope.launch {
+            combine(
+                calculationSettingsRepository.data,
+                favoriteLocationsRepository.data,
+            ) { calc, locations ->
+                val country = locations.firstOrNull { it.id == calc.locationId }?.locationDetail?.country
+                calc.parameters == null && country?.code?.uppercase() == "BD"
+            }.distinctUntilChanged().collect { shouldApply ->
+                if (shouldApply) {
+                    calculationSettingsRepository.update {
+                        if (it.parameters == null) it.copy(parameters = BangladeshProfile.parameters) else it
+                    }
+                }
+            }
+        }
     }
 
     /** What the home permission gate needs to decide which permissions to re-request on load. */

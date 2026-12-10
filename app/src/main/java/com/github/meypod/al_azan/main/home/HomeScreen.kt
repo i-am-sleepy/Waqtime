@@ -77,6 +77,7 @@ import com.github.meypod.al_azan.core.presentation.util.swipeNavigate
 import com.github.meypod.al_azan.core.util.device.DeviceUtils
 import com.github.meypod.al_azan.main.home.components.ConfigHintCard
 import com.github.meypod.al_azan.main.home.components.HomeHeader
+import com.github.meypod.al_azan.main.home.components.ForbiddenTimesCard
 import com.github.meypod.al_azan.main.home.components.SahriIftarCard
 import com.github.meypod.al_azan.main.home.components.ShariaTimesBox
 import com.github.meypod.al_azan.main.home.components.ShariaTimesBoxUiState
@@ -388,6 +389,13 @@ fun HomeScreen(
                     SahriIftarCard(
                         shariaTimes = uiState.shariaTimes,
                         location = uiState.location,
+                        now = uiState.currentInstant,
+                        locale = uiState.locale,
+                        numberingSystem = uiState.numberingSystem,
+                        is24Hours = uiState.is24Hour,
+                    )
+                    ForbiddenTimesCard(
+                        shariaTimes = uiState.shariaTimes,
                         now = uiState.currentInstant,
                         locale = uiState.locale,
                         numberingSystem = uiState.numberingSystem,
