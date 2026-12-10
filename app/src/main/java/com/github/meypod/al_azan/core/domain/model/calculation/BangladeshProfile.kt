@@ -15,23 +15,28 @@ import kotlin.time.Instant
  * Calibrated with the real Adhan library against the IFB official Ramadan 2026 timetable
  * (all 30 Dhaka days within one minute; 98 to 99% of all 63 districts within one minute):
  *
- *  - Fajr: 17.6 degrees (standard Karachi is 18 degrees; IFB's Fajr runs about 2 minutes later).
- *  - Maghrib / Iftar: astronomical sunset, no extra margin (official Iftar is the sunset time).
+ *  - Fajr: 17.55 degrees (standard Karachi is 18 degrees; IFB's Fajr runs about 2 minutes later).
+ *  - Maghrib / Iftar: sunset plus a 2 minute margin (see [MAGHRIB_ANGLE]).
  *  - Sahri end: the 18.1 degree dawn cut down to the whole minute (see [sahriEnd]).
  *  - Asr: Hanafi (shadow twice the object), as printed in Bangladeshi timetables.
- *  - Dhuhr (+4 min after solar noon) and Isha (18 degrees) are provisional: they follow common
+ *  - Dhuhr (+4 min after solar noon) and Isha (18 degrees, +2 min) are provisional: they follow common
  *    Bangladeshi timetables but were not verified against an official IFB table. Users can
  *    fine-tune them in Adjustments.
  */
 object BangladeshProfile {
-    const val FAJR_ANGLE = 17.6
+    const val FAJR_ANGLE = 17.55
     const val ISHA_ANGLE = 18.0
     const val SAHRI_ANGLE = 18.1
 
-    /** Sun altitude (degrees below the horizon) for Maghrib/Iftar: the standard sunset, about 12 seconds earlier. */
+    /**
+     * Sun altitude (degrees below the horizon) for Maghrib/Iftar. Standard sunset is 0.833; 0.77 is
+     * about 17 seconds earlier. Together with the 2 minute margin below this reproduces the official
+     * Iftar (about sunset + 1.8 minutes) on all 30 Dhaka days.
+     */
     const val MAGHRIB_ANGLE = 0.77
+    const val MAGHRIB_MARGIN_MINUTES = 2
     const val DHUHR_MARGIN_MINUTES = 4
-    const val ISHA_MARGIN_MINUTES = 0
+    const val ISHA_MARGIN_MINUTES = 2
 
     val parameters: CalculationParameters
         get() {
@@ -43,7 +48,7 @@ object BangladeshProfile {
                 madhab = Madhab.HANAFI,
                 methodAdjustments = base.methodAdjustments.copy(
                     dhuhr = DHUHR_MARGIN_MINUTES,
-                    maghrib = 0,
+                    maghrib = MAGHRIB_MARGIN_MINUTES,
                     isha = ISHA_MARGIN_MINUTES,
                 ),
             )
