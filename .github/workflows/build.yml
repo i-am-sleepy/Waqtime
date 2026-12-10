@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon :app:testDebugUnitTest --tests "com.github.meypod.al_azan.core.domain.model.calculation.Bangladesh*" -i 2>&1 | tee test.log
+          ./gradlew --no-daemon :app:testDebugUnitTest --tests "com.github.meypod.al_azan.core.domain.model.calculation.*" -i 2>&1 | tee test.log
           echo "---- accuracy results ----"
           grep -E "BDTEST|BDGRID|BDDIST|BDTP" test.log || true
 
