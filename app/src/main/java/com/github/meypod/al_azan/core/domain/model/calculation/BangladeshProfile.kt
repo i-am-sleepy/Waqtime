@@ -12,24 +12,26 @@ import kotlin.time.Instant
 /**
  * Waqtime's "Bangladesh (Islamic Foundation)" calculation profile.
  *
- * Calibrated against the Islamic Foundation Bangladesh (IFB) official Ramadan 2026 timetable
- * (Dhaka, 30 days): Fajr and Iftar are within one minute of the official figure on every day.
+ * Calibrated with the real Adhan library against the IFB official Ramadan 2026 timetable
+ * (all 30 Dhaka days within one minute; 98 to 99% of all 63 districts within one minute):
  *
- *  - Fajr: 17.5 degrees (standard Karachi is 18 degrees; IFB runs about 2 minutes later).
- *  - Maghrib / Iftar: sunset plus 2 minutes (a safety margin).
- *  - Sahri end: the 18 degree dawn, cut down to the whole minute (see [sahriEnd]).
+ *  - Fajr: 17.6 degrees (standard Karachi is 18 degrees; IFB's Fajr runs about 2 minutes later).
+ *  - Maghrib / Iftar: astronomical sunset, no extra margin (official Iftar is the sunset time).
+ *  - Sahri end: the 18.1 degree dawn cut down to the whole minute (see [sahriEnd]).
  *  - Asr: Hanafi (shadow twice the object), as printed in Bangladeshi timetables.
- *  - Dhuhr: 4 minutes after solar noon and Isha: 18 degrees plus 2 minutes. These two are
- *    provisional: they follow the common Bangladeshi timetables but were not verified against an
- *    official IFB table. Users can fine-tune them in Adjustments.
+ *  - Dhuhr (+4 min after solar noon) and Isha (18 degrees) are provisional: they follow common
+ *    Bangladeshi timetables but were not verified against an official IFB table. Users can
+ *    fine-tune them in Adjustments.
  */
 object BangladeshProfile {
-    const val FAJR_ANGLE = 17.5
+    const val FAJR_ANGLE = 17.6
     const val ISHA_ANGLE = 18.0
-    const val SAHRI_ANGLE = 18.0
+    const val SAHRI_ANGLE = 18.1
+
+    /** Sun altitude (degrees below the horizon) for Maghrib/Iftar: the standard sunset, about 12 seconds earlier. */
+    const val MAGHRIB_ANGLE = 0.77
     const val DHUHR_MARGIN_MINUTES = 4
-    const val MAGHRIB_MARGIN_MINUTES = 2
-    const val ISHA_MARGIN_MINUTES = 2
+    const val ISHA_MARGIN_MINUTES = 0
 
     val parameters: CalculationParameters
         get() {
@@ -37,10 +39,11 @@ object BangladeshProfile {
             return base.copy(
                 fajrAngle = FAJR_ANGLE,
                 ishaAngle = ISHA_ANGLE,
+                maghribAngle = MAGHRIB_ANGLE,
                 madhab = Madhab.HANAFI,
                 methodAdjustments = base.methodAdjustments.copy(
                     dhuhr = DHUHR_MARGIN_MINUTES,
-                    maghrib = MAGHRIB_MARGIN_MINUTES,
+                    maghrib = 0,
                     isha = ISHA_MARGIN_MINUTES,
                 ),
             )
@@ -54,6 +57,7 @@ object BangladeshProfile {
             params.fajrAngle == ref.fajrAngle &&
             params.ishaAngle == ref.ishaAngle &&
             params.ishaInterval == ref.ishaInterval &&
+            params.maghribAngle == ref.maghribAngle &&
             params.madhab == ref.madhab &&
             params.methodAdjustments == ref.methodAdjustments
     }

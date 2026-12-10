@@ -5,6 +5,7 @@ import io.github.meypod.adhan_kotlin.Coordinates
 import io.github.meypod.adhan_kotlin.PrayerTimes
 import io.github.meypod.adhan_kotlin.data.DateComponents
 import io.github.meypod.adhan_kotlin.model.Rounding
+import org.junit.Ignore
 import org.junit.Test
 import kotlin.math.abs
 import kotlin.math.ceil
@@ -45,6 +46,7 @@ class BangladeshDistrictCalibrationTest {
         "round" to { x -> floor(x + 0.5).toInt() }, "floor" to { x -> floor(x).toInt() }, "ceil" to { x -> ceil(x).toInt() },
     )
 
+    @Ignore("diagnostic, run on demand")
     @Test
     fun grid() {
         val rows = load()
