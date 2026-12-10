@@ -20,7 +20,6 @@ import com.github.meypod.al_azan.core.domain.model.calculation.BangladeshProfile
 import com.github.meypod.al_azan.core.domain.model.calculation.toCoordinates
 import com.github.meypod.al_azan.core.domain.model.favorite_location.FavoriteLocation
 import com.github.meypod.al_azan.core.domain.model.settings.NumberingSystem
-import com.github.meypod.al_azan.core.domain.util.formatInstant
 import com.github.meypod.al_azan.core.presentation.components.ACard
 import kotlin.time.Instant
 
@@ -50,9 +49,8 @@ fun SahriIftarCard(
     }
     if (shariaTimes != null && sahri != null) {
         val iftar = shariaTimes.maghrib
-        val pattern = if (is24Hours) "HH:mm" else "hh:mm"
-        val sahriText = formatInstant(sahri, locale, "gregorian", pattern, numberingSystem)
-        val iftarText = formatInstant(iftar, locale, "gregorian", pattern, numberingSystem)
+        val sahriText = clockText(sahri, locale, numberingSystem, is24Hours)
+        val iftarText = clockText(iftar, locale, numberingSystem, is24Hours)
         val remainingMillis = when {
             now < sahri -> (sahri - now).inWholeMilliseconds
             now < iftar -> (iftar - now).inWholeMilliseconds

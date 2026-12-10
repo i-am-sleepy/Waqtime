@@ -437,6 +437,20 @@ class HomeViewModel
                     } else {
                         null
                     }
+                    val neighbour = { days: Int ->
+                        if (calcSettings.parameters != null && location != null) {
+                            getShariaTimesUseCase(
+                                instant = addDaysTimeZoneAware(viewingInstant, days),
+                                calculationParameters = calcSettings.parameters,
+                                calculationAdjustments = calcSettings.calculationAdjustments,
+                                arabicCalendar = settings.selectedArabicCalendar,
+                                midnightMethod = calcSettings.midnightMethod,
+                                locationDetail = location.locationDetail,
+                            ).timesOrNull
+                        } else {
+                            null
+                        }
+                    }
                     val viewingDate = viewingInstant.toLocalDate()
                     val skippedPrayers = settings.skippedOccurrences
                         .filterIsInstance<SkippedAlarm.Adhan>()
@@ -445,6 +459,8 @@ class HomeViewModel
                         .toSet()
                     it.copy(
                         shariaTimes = shariaTimesResult?.timesOrNull,
+                        shariaTimesYesterday = neighbour(-1),
+                        shariaTimesTomorrow = neighbour(1),
                         prayerTimesUnresolvable = shariaTimesResult is ShariaTimesResult.Unresolvable,
                         skippedPrayers = skippedPrayers,
                     )

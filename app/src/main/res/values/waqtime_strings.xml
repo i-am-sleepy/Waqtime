@@ -7,9 +7,15 @@
     <string name="iftar">Iftar</string>
     <string name="sahri_ends_in">Sahri ends in %1$s</string>
     <string name="iftar_in">Iftar in %1$s</string>
-    <string name="forbidden_times_title">Forbidden prayer times</string>
-    <string name="forbidden_morning">Sunrise</string>
-    <string name="forbidden_noon">Midday (zawal)</string>
-    <string name="forbidden_evening">Sunset</string>
-    <string name="forbidden_ongoing">now</string>
+    <string name="wq_forbidden_time">Forbidden Time</string>
+    <string name="wq_ishraq">Ishraq</string>
+    <string name="wq_chasht">Chasht</string>
+    <string name="wq_zawal">Salatuz Zawal</string>
+    <string name="wq_awwabin">Awwabin</string>
+    <string name="wq_current_prayer">Current Prayer</string>
+    <string name="wq_current_time">Current Time</string>
+    <string name="wq_next_prayer">Next Prayer</string>
+    <string name="wq_time_remaining">Time Remaining: %1$s</string>
+    <string name="wq_duration_h_m">%1$d Hour %2$d Minutes</string>
+    <string name="wq_duration_m">%1$d Minutes</string>
 </resources>

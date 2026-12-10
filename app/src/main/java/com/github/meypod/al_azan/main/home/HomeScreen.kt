@@ -8,6 +8,8 @@ import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -75,12 +77,12 @@ import com.github.meypod.al_azan.core.presentation.components.ScreenScaffold
 import com.github.meypod.al_azan.core.presentation.util.dropShadow2
 import com.github.meypod.al_azan.core.presentation.util.swipeNavigate
 import com.github.meypod.al_azan.core.util.device.DeviceUtils
+import com.github.meypod.al_azan.core.domain.model.calculation.DayPeriods
 import com.github.meypod.al_azan.main.home.components.ConfigHintCard
 import com.github.meypod.al_azan.main.home.components.HomeHeader
-import com.github.meypod.al_azan.main.home.components.ForbiddenTimesCard
+import com.github.meypod.al_azan.main.home.components.CurrentNextPrayerCard
+import com.github.meypod.al_azan.main.home.components.PrayerPeriodsCard
 import com.github.meypod.al_azan.main.home.components.SahriIftarCard
-import com.github.meypod.al_azan.main.home.components.ShariaTimesBox
-import com.github.meypod.al_azan.main.home.components.ShariaTimesBoxUiState
 import io.github.meypod.adhan_kotlin.CalculationMethod
 import io.github.meypod.adhan_kotlin.MidnightMethod
 import io.github.meypod.adhan_kotlin.data.DateComponents
@@ -386,49 +388,54 @@ fun HomeScreen(
                             unresolvableTimes = uiState.prayerTimesUnresolvable,
                         )
                     }
-                    SahriIftarCard(
-                        shariaTimes = uiState.shariaTimes,
-                        location = uiState.location,
-                        now = uiState.currentInstant,
-                        locale = uiState.locale,
-                        numberingSystem = uiState.numberingSystem,
-                        is24Hours = uiState.is24Hour,
-                    )
-                    ForbiddenTimesCard(
-                        shariaTimes = uiState.shariaTimes,
-                        now = uiState.currentInstant,
-                        locale = uiState.locale,
-                        numberingSystem = uiState.numberingSystem,
-                        is24Hours = uiState.is24Hour,
-                    )
-                    ShariaTimesBox(
-                        ShariaTimesBoxUiState(
-                            shariahTimes = uiState.shariaTimes,
+                    val periods = remember(
+                        uiState.shariaTimes,
+                        uiState.shariaTimesYesterday,
+                        uiState.shariaTimesTomorrow,
+                    ) {
+                        uiState.shariaTimes?.let { t ->
+                            DayPeriods.compute(
+                                tahajjudStart = uiState.shariaTimesYesterday?.tahajjud,
+                                fajr = t.fajr,
+                                sunrise = t.sunrise,
+                                dhuhr = t.dhuhr,
+                                asr = t.asr,
+                                maghrib = t.maghrib,
+                                isha = t.isha,
+                                nextFajr = uiState.shariaTimesTomorrow?.fajr,
+                            )
+                        } ?: emptyList()
+                    }
+                    Column(
+                        Modifier
+                            .weight(1f, fill = false)
+                            .verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
+                    ) {
+                        CurrentNextPrayerCard(
+                            periods = periods,
+                            now = uiState.currentInstant,
                             locale = uiState.locale,
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
-                            highlightedShariaTime = uiState.highlightedShariaTime,
-                            hiddenPrayers = uiState.hiddenPrayers,
-                            themeColor = uiState.themeColor,
-                            skippedPrayers = uiState.skippedPrayers,
+                        )
+                        SahriIftarCard(
+                            shariaTimes = uiState.shariaTimes,
+                            location = uiState.location,
                             now = uiState.currentInstant,
-                        ),
-                        wideLayout = wideLayout,
-                        // Flexible child so it gets the height remaining after the hint
-                        // card, wrapping its content; non-classic also grows by the
-                        // column's upward offset so its bottom reaches the screen bottom.
-                        modifier = Modifier
-                            .weight(1f, fill = false)
-                            .then(
-                                if (uiState.themeColor.isClassic()) {
-                                    Modifier
-                                } else {
-                                    Modifier.extendMaxHeightBy(
-                                        dimensionResource(R.dimen.home_card_padding),
-                                    )
-                                },
-                            ),
-                    )
+                            locale = uiState.locale,
+                            numberingSystem = uiState.numberingSystem,
+                            is24Hours = uiState.is24Hour,
+                        )
+                        PrayerPeriodsCard(
+                            periods = periods,
+                            now = uiState.currentInstant,
+                            locale = uiState.locale,
+                            numberingSystem = uiState.numberingSystem,
+                            is24Hours = uiState.is24Hour,
+                        )
+                        Spacer(Modifier.height(80.dp))
+                    }
                 }
             }
         }

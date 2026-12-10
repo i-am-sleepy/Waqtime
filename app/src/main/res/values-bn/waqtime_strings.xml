@@ -7,9 +7,15 @@
     <string name="iftar">ইফতার</string>
     <string name="sahri_ends_in">সাহরি শেষ হতে বাকি %1$s</string>
     <string name="iftar_in">ইফতার হতে বাকি %1$s</string>
-    <string name="forbidden_times_title">নামাজ নিষিদ্ধ সময়</string>
-    <string name="forbidden_morning">সূর্যোদয়</string>
-    <string name="forbidden_noon">দুপুর (যাওয়াল)</string>
-    <string name="forbidden_evening">সূর্যাস্ত</string>
-    <string name="forbidden_ongoing">চলমান</string>
+    <string name="wq_forbidden_time">নিষিদ্ধ সময়</string>
+    <string name="wq_ishraq">ইশরাক</string>
+    <string name="wq_chasht">চাশত</string>
+    <string name="wq_zawal">সালাতুয যাওয়াল</string>
+    <string name="wq_awwabin">আওয়াবিন</string>
+    <string name="wq_current_prayer">চলমান নামাজ</string>
+    <string name="wq_current_time">বর্তমান সময়</string>
+    <string name="wq_next_prayer">পরবর্তী নামাজ</string>
+    <string name="wq_time_remaining">বাকি সময়: %1$s</string>
+    <string name="wq_duration_h_m">%1$d ঘণ্টা %2$d মিনিট</string>
+    <string name="wq_duration_m">%1$d মিনিট</string>
 </resources>
