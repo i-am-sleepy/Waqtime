@@ -32,7 +32,7 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon :app:testDebugUnitTest --tests "com.github.meypod.al_azan.core.domain.model.calculation.Bangladesh*" -i 2>&1 | tee test.log
           echo "---- accuracy results ----"
-          grep -E "BDTEST|BDGRID" test.log || true
+          grep -E "BDTEST|BDGRID|BDDIST" test.log || true
 
       - uses: actions/upload-artifact@v4
         if: always()
