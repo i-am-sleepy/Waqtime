@@ -16,7 +16,7 @@ import kotlin.time.Instant
  * (all 30 Dhaka days within one minute; 98 to 99% of all 63 districts within one minute):
  *
  *  - Fajr: 17.55 degrees (standard Karachi is 18 degrees; IFB's Fajr runs about 2 minutes later).
- *  - Maghrib / Iftar: sunset plus a 2 minute margin (see [MAGHRIB_ANGLE]).
+ *  - Maghrib / Iftar: about 1.7 minutes after sunset (see [MAGHRIB_ANGLE]).
  *  - Sahri end: the 18.1 degree dawn cut down to the whole minute (see [sahriEnd]).
  *  - Asr: Hanafi (shadow twice the object), as printed in Bangladeshi timetables.
  *  - Dhuhr (+4 min after solar noon) and Isha (18 degrees, +2 min) are provisional: they follow common
@@ -29,12 +29,12 @@ object BangladeshProfile {
     const val SAHRI_ANGLE = 18.1
 
     /**
-     * Sun altitude (degrees below the horizon) for Maghrib/Iftar. Standard sunset is 0.833; 0.77 is
-     * about 17 seconds earlier. Together with the 2 minute margin below this reproduces the official
-     * Iftar (about sunset + 1.8 minutes) on all 30 Dhaka days.
+     * Sun altitude (degrees below the horizon) for Maghrib/Iftar. Standard sunset is 0.833; the library
+     * only uses this angle when it is later than sunset, so 0.98 (about 40 seconds later) plus a 1 minute
+     * margin reproduces the official Iftar (about sunset + 1.7 minutes) on the Dhaka timetable.
      */
-    const val MAGHRIB_ANGLE = 0.77
-    const val MAGHRIB_MARGIN_MINUTES = 2
+    const val MAGHRIB_ANGLE = 0.98
+    const val MAGHRIB_MARGIN_MINUTES = 1
     const val DHUHR_MARGIN_MINUTES = 4
     const val ISHA_MARGIN_MINUTES = 2
 
