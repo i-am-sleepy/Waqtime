@@ -23,6 +23,20 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    flavorDimensions += "edition"
+    productFlavors {
+        // The complete app.
+        create("full") { dimension = "edition" }
+        // Tiny edition: Bangladesh-only place list, silent adhan placeholders, arm64 only, English and Bangla.
+        // Installs next to the full app. Built with -PwaqtimeLite=true so the language filter applies.
+        create("lite") {
+            dimension = "edition"
+            applicationIdSuffix = ".lite"
+            versionNameSuffix = "-lite"
+            ndk { abiFilters += "arm64-v8a" }
+        }
+    }
+
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
@@ -43,7 +57,12 @@ android {
         buildConfig = true
     }
 
-    androidResources { generateLocaleConfig = true }
+    androidResources {
+        generateLocaleConfig = true
+        if (providers.gradleProperty("waqtimeLite").isPresent) {
+            localeFilters += listOf("en", "bn")
+        }
+    }
 
     // Robolectric resolves resources and the manifest for the unit tests that need a real Android runtime.
     testOptions { unitTests { isIncludeAndroidResources = true } }

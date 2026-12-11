@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon :app:testDebugUnitTest --tests "com.github.meypod.al_azan.core.domain.model.calculation.*" --tests "com.github.meypod.al_azan.core.domain.util.BanglaCalendarTest" -i 2>&1 | tee test.log
+          ./gradlew --no-daemon :app:testFullDebugUnitTest --tests "com.github.meypod.al_azan.core.domain.model.calculation.*" --tests "com.github.meypod.al_azan.core.domain.util.BanglaCalendarTest" -i 2>&1 | tee test.log
           echo "---- accuracy results ----"
           grep -E "BDTEST|BDGRID|BDDIST|BDTP" test.log || true
 
@@ -43,38 +43,41 @@ jobs:
             app/build/reports/tests
           if-no-files-found: ignore
 
-      - name: Build release APK
+      - name: Build release APKs (full and lite)
         shell: bash
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon :app:assembleRelease --stacktrace 2>&1 | tee build.log
+          ./gradlew --no-daemon :app:assembleFullRelease --stacktrace 2>&1 | tee build.log
+          ./gradlew --no-daemon -PwaqtimeLite=true :app:assembleLiteRelease --stacktrace 2>&1 | tee build-lite.log
 
-      - name: Sign APK (test key, for side-loading only)
+      - name: Sign APKs (test key, for side-loading only)
         run: |
           set -euo pipefail
           BT=$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)
-          SRC=$(ls app/build/outputs/apk/release/*.apk | head -1)
-          VN=$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"(.*)".*/\1/')
-          OUT="Waqtime-${VN}-build${GITHUB_RUN_NUMBER}.apk"
-          "$ANDROID_HOME/build-tools/$BT/apksigner" sign \
-            --ks signing/waqtime-test.jks --ks-key-alias waqtime \
-            --ks-pass pass:waqtime-test --key-pass pass:waqtime-test \
-            --out "$OUT" "$SRC"
-          "$ANDROID_HOME/build-tools/$BT/apksigner" verify --print-certs "$OUT" | head -3
-          ls -la "$OUT"
-          echo "APK_FILE=$OUT" >> "$GITHUB_ENV"
+          VN=$(grep -m1 'versionName = ' app/build.gradle.kts | sed -E 's/.*"(.*)".*/\1/')
+          for ed in full lite; do
+            SRC=$(ls app/build/outputs/apk/$ed/release/*.apk | head -1)
+            if [ "$ed" = lite ]; then OUT="Waqtime-Lite-${VN}-build${GITHUB_RUN_NUMBER}.apk"; else OUT="Waqtime-${VN}-build${GITHUB_RUN_NUMBER}.apk"; fi
+            "$ANDROID_HOME/build-tools/$BT/apksigner" sign \
+              --ks signing/waqtime-test.jks --ks-key-alias waqtime \
+              --ks-pass pass:waqtime-test --key-pass pass:waqtime-test \
+              --out "$OUT" "$SRC"
+            "$ANDROID_HOME/build-tools/$BT/apksigner" verify "$OUT"
+            ls -la "$OUT"
+          done
+          echo "APK_FILES=$(ls Waqtime-*.apk | tr '\n' ' ')" >> "$GITHUB_ENV"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ env.APK_FILE }}
-          path: ${{ env.APK_FILE }}
+          name: waqtime-apks
+          path: Waqtime-*.apk
 
       - name: Publish to the 'latest' release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete latest --yes --cleanup-tag || true
-          gh release create latest "$APK_FILE" --prerelease \
+          gh release create latest $APK_FILES --prerelease \
             --title "Latest build (${GITHUB_SHA::7})" \
             --notes "Automatic build of commit ${GITHUB_SHA::7}. Signed with a public test key: for personal side-loading only."
 
@@ -86,5 +89,5 @@ jobs:
         run: |
           gh release view logs >/dev/null 2>&1 || gh release create logs --prerelease --title "Build logs" --notes "Latest build logs, replaced on every build."
           files=""
-          for f in test.log build.log; do [ -f "$f" ] && files="$files $f"; done
+          for f in test.log build.log build-lite.log; do [ -f "$f" ] && files="$files $f"; done
           if [ -n "$files" ]; then gh release upload logs $files --clobber; fi

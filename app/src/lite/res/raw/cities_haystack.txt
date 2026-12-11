@@ -1,0 +1,680 @@
+Azimpur,Azimpur Dhaka Bangladesh|23.7298|90.3854|BD
+Badarganj,Badarganja|25.67419|89.05377|BD
+Bagerhat,Bagerhat Town,Bagerkhat,Bagherhat,Bāgerhāt,Bāgherhāt,Багерхат|22.65657|89.79123|BD
+Bājitpur,Bajitpur,Bajutpur|24.21623|90.95002|BD
+Bāndarban,Bandarban,Bardarban,Бандарбан|22.19534|92.21946|BD
+Baniachang,Banivachong,Baniyachong,Baniyachung,Bāniyāchung|24.51863|91.35787|BD
+Barishal,BZL,Barisal,Barisal Sadar,Barisāl,Barīsal Sadar,barisala,Барисал,বরিশাল|22.70497|90.37013|BD
+Bera,Berah,Beru,Беру|24.07821|89.63262|BD
+Bhairab Bāzār,Bhairab Bazar,Bhairab Town,bhairaba bajara,ভৈরব বাজার|24.0524|90.9764|BD
+Bhāndāria,Bhandaria|22.48898|90.06273|BD
+Bhātpāra Abhaynagar,Abhaynagar,Bhatpara Abhaynagar|23.01472|89.43936|BD
+Bherāmāra,Bhairamara,Bheramara|24.02452|88.99234|BD
+Bhola,Bhola District,Bkhola,Huyen Bhola,Huyện Bhola,bhola jela,bhola jila,bo la xian,Бхола,ضلع بھولا,ভোলা জিলা,ভোলা জেলা,波拉縣|22.68759|90.64403|BD
+Bibir Hat,Fatikchhari,bibirahata,বিবিরহাট|22.68347|91.79058|BD
+Bogra,Bogora,bagura,bogura,bwgra,Богра,بوگرا,বগুড়া,ボグラ|24.85098|89.37108|BD
+Burhānuddin,Barahanuddin,Barahānuddin,Burhanuddin|22.49518|90.72391|BD
+Char Bhadrāsan|23.30916|90.22698|BD
+Char Golora|23.82037|90.12175|BD
+Chattogram,CGP,Cattagram,Caṭṭagrām,Cetagons,Chitagong,Chittagong,Chittagong Ghat,Chottogram,Chôţţogram,Citagaon,Citagong,Citagonga,Citagongas,Citagongo,Cittaqonq,Cottogram,Csittagong,Islamabad,Tsitankon'nk,catagamva,cattagrama,chitagong,chittagon,chytagwng,cirragean,cit ta kxng,citagonga,cittagang,cittagonga,cittakon,ji da gang,ji da gang shi,shytaghwngh,shytajwnj,zytgwng,Çitagong,Çittaqonq,Ćottogram,Ĉitagongo,Čattagrám,Čitagonga,Čitagongas,Čitágáon,Čėtagons,Τσιταγκόνγκ,Читагонг,Читтагонг,Читтаґонґ,טשיטאגאנג,ציטגונג,شيتاجونج,شيتاغونغ,چٹاگانگ,چیتاگونگ,चटगाँव,चट्टग्राम,चिटागोंग,চট্টগ্রাম,ચિત્તાગોંગ,சிட்டகொங்,చిట్టగాంగ్,ಚಿತ್ತಗಾಂಗ್,ചിറ്റഗോങ്,จิตตะกอง,စစ်တကောင်းမြို့,ჩიტაგონგი,チッタゴン,吉大港,吉大港市,치타공|22.3384|91.83168|BD
+Chhāgalnāiya,Chhagainaya,Chhagalnaia,Chhagalnaiya,Chhagalnaya,Paschim Chhagalnaiya,Paschim Chhāgalnāiya,West Chhagal Naiya,West Chhagalnaia|23.02475|91.51091|BD
+Chhātak,Cehatak,Chatak,Chattakbazar,Chhatak,Chhatar Bazaar|25.03852|91.66958|BD
+Chilmāri,Chillmari,Chilmari|25.55613|89.67097|BD
+Comilla,CLA,Komila,Komilla,Komille,Kumilla,Kumillā,khu mi l la,komilla,kumilla,kumirra,kwmyla,Комилла,Комилле,کومیلا,कोमिल्ला,কুমিল্লা,คูมิลลา,クミッラ|23.46186|91.18503|BD
+Cox’s Bāzār,CXB,Cox's Bazar,Koks-Bazar,Кокс-Базар|21.43973|92.00955|BD
+Dhaka,DAC,Daaka,Daca,Dacca,Dacca - dhaka,Dacca - ঢাকা,Daka,Dakah,Dakk,Dakka,Dakkae,Dakke,Dako,Deka,Dgaka,Dháka,Dhâkâ,Dəkkə,Mujib City,Ntaka,Ntakka,da ka,daka,dakka,dhaka,dhakka,dka,takka,thaka,Ντάκα,Ντάκκα,Даака,Дака,Даккæ,Дакка,Дакке,Дгака,Դաքքա,דאקא,דאקה,داكا,داکا,دكا,ڈھاکہ,ޑާކާ,ढाका,ঢাকা,ਢਾਕਾ,ઢાકા,ଢାକା,டாக்கா,ఢాకా,ಢಾಕಾ,ഢാക്ക,ඩකා,ธากา,དྷ་ཁ།,ဒါကာမြို့,დაკა,ዳካ,ダッカ,达卡,達卡,다카|23.7104|90.40744|BD
+Dinājpur,Dinajpur|25.62745|88.63779|BD
+Dohār,Dohai,Dohar,Dohāi,Sutarpara,Sutārpara|23.59311|90.14251|BD
+Farīdpur,Faridpur|23.60612|89.84064|BD
+Feni,Feni Bangladesh,Fenny,pheni,ফেনী|23.0144|91.3966|BD
+Gafargaon,Gaffargaon,Ghafargaon|24.432|90.5585|BD
+Gaibandha,Gaibanda|25.3293|89.5438|BD
+Gaurnadi,Gournadi|22.97372|90.22376|BD
+Habiganj,Habiganj Bazar,Habiganj Sadar,Hobiganj,habiganja,হবিগঞ্জ|24.38044|91.41299|BD
+Hājīganj|23.25191|90.85508|BD
+Ishurdi,IRD,Ishurda,isbaradi,ইশ্বরদী|24.12858|89.06573|BD
+Jahedpur,Jahidpur|24.83333|91.65|BD
+Jamālpur,Jamaipur,Jamalpur,Singhjani,Singhjāni|24.91965|89.94812|BD
+Jessore,JSR|23.16971|89.21371|BD
+Jhingergācha,Jhikargacha,Jhikargachha,Jhikargāchha,Jhikergacha,Jhingergacha,Jhinkargacha|23.11134|89.09061|BD
+Joymontop|23.78789|90.16472|BD
+Joypur Hāt,Jaipur Hat,Jaipur Hāt,Jaypur Hat,Joypur Hat|25.10147|89.02734|BD
+Kālia,Bara Kalia,Bara Kālia,Kalia,Kalija,Калия|23.043|89.63094|BD
+Kālīganj,Aliganj,Kaliganj,Kaliganja|23.40964|89.13801|BD
+Kashimnagar|23.81773|90.11595|BD
+Kesabpur,Keshabpur|22.90725|89.21954|BD
+Khagrachhari,Changrachhari,Khabangpari,Khagrachari,Khagrāchari,Khagrāchhari,Kkhagrachari,Кхаграчари|23.10787|91.97007|BD
+Khanbaniara|23.78225|90.18382|BD
+Khulna,Khulnâ,Kkhelna,Kkhulna,Kulna,Kulno,khulana,khwlna,ku er na shi,kulna,kuruna,Кулна,Кхелна,Кхулна,خولنا,کھلنا,खुलना,খুলনা,குல்னா,クルナ,库尔纳市,쿨나|22.80979|89.56439|BD
+Kishorganj,Kisharganj,Kishoreganj,Kishoreganj Municipality|24.43944|90.78291|BD
+Kushtia,Khustia|23.9028|89.11943|BD
+Lākshām,Laksam,Laksham|23.24018|91.12143|BD
+Lakshmīpur,Lakshmipur,Lakshmipur Jela,Lakshmipur Zila,laksmipura jela,লক্ষ্মীপুর জেলা|22.9443|90.83005|BD
+Lālmohan,Char Lalmohan,Char Lalmohun,Char Lālmohan,Dhar Lalmohan,Lalmohan|22.33774|90.73708|BD
+Lalmonirhat,LLJ,Lalmanir Hat,Lalmanirat,Lalmanirhat,Lālmanir Hāt|25.91719|89.44595|BD
+Madaripur,Mādārīpur|23.17097|90.20935|BD
+Magura,Districtul Magura,Huyen Magura,Huyện Magura,Magura District,ma gu la xian,magura jela,magura jila,Магура,ضلع ماگورا,ماگورا ضلع,মাগুরা জিলা,মাগুরা জেলা,马古拉县|23.48702|89.41592|BD
+Mahasthangarh,Mahastan,Makhastan,Махастан|24.96111|89.34278|BD
+Manikchari,Manikchhari,Mānikchhari|22.83957|91.84128|BD
+Mathba,Matbari,Matbaria,Matbāri,Mathbari,Mathbaria,Sankibhanga|22.28616|89.95883|BD
+Maulavi Bāzār,Maulavi Bazar,Maulvi Bazar,Maulvi Bāzār,Moulvi Bazar,Moulvi Bazar Municipality,Moulvi Bāzār|24.48888|91.77075|BD
+Mehendiganj,Mehdigunj|22.82257|90.52859|BD
+Mirzāpur,Mirzapur,Mrizapur,Мирзапур|24.10287|90.09841|BD
+Morrelgonj,Fakirertakia,Fakirertākia,Morrelganj,Morrellganj|22.45566|89.85584|BD
+Muktāgācha,Muktagacha,Muktagachha|24.76484|90.25698|BD
+Mymensingh,Majmensingkh,Mymensing,Nasirabad,Nasirābād,mayamanasinha,Майменсингх,ময়মনসিংহ|24.75636|90.40646|BD
+Nabīnagar|23.88791|90.96792|BD
+Nāgarpur,Nagarpur,Nagurpoor|24.05783|89.87696|BD
+Nageswari,Nagasewari,Nageshawari,Nageshwari,Nagheswari,Nāgeshwari,Paschim Nageswari|25.96817|89.69153|BD
+Nālchiti,Nalchhiti,Nalchiti|22.63696|90.27195|BD
+Narail,Aladatpur,Alādātpur,Naral,Narāl|23.15509|89.49515|BD
+Nārāyanganj,Narajanganj,Narayanganj|23.61352|90.50298|BD
+Narsingdi,Narsinghdi,Satirpara,Satirpāra|23.92298|90.71768|BD
+Natore,Nator,Nātor,Натор|24.41112|88.98673|BD
+Nawābganj,Nawabganj|24.59025|88.27444|BD
+Netrakona,Satpai,Sātpāi|24.88352|90.72898|BD
+Nilphamari|25.94167|88.84667|BD
+Nowlamary,na'olamari,নওলামারী|23.67346|88.98885|BD
+Pābna,Pabna,Pabne,Пабне|24.00644|89.2372|BD
+Pālang|23.21824|90.35076|BD
+Paltan,Paltan Dhaka Bangladesh|23.73625|90.41426|BD
+Panchagarh,Pachagar,Pachagarh,Pachāgarh|26.33338|88.55777|BD
+Paotana Hat,Shibdeb|25.66473|89.5026|BD
+Pār Naogaon,Par Naogaon|24.80418|88.94875|BD
+Parbatipur,Parvatipur,Pārvatīpur|25.66369|88.93093|BD
+Parvez Ali Hossain|23.78758|90.16487|BD
+Parvez Ali|23.81741|90.11921|BD
+Patiya,Patia|22.29543|91.979|BD
+Phultala|22.71673|89.51194|BD
+Pīrgaaj,Pirgaaj,Pirganj,Pīrganj|25.85587|88.35943|BD
+Pirojpur,Perijpur,Perojpur Municipality|22.57965|89.97521|BD
+Purbadhala,Purbba Dhala|24.94077|90.60025|BD
+Puthia,Putkhija,Путхия|24.36537|88.83431|BD
+Rāipur,Deyanatpur,Deyānatpur,Raipur,Rajpur,Raypur,Райпур|23.0391|90.76808|BD
+Rājshāhi,RJH,Radzhshakhi,Rajshahi,Rampur Baolia,Rampur Bauleah,Rampur Boalia,rajasahi,Раджшахи,রাজশাহী|24.374|88.60114|BD
+Rāmganj,Ramganj,Ratanpur|23.1006|90.84989|BD
+Ramnagar,Munshinagar,Munsinagar|23.7772|90.17604|BD
+Rangpur,Kotwali,Kotwāli,Mosque Rangpur,RAU,Rangpur City,Rangpuras,Rongpur,lang bu er shi,langpuleu,rampura,ranpuru,Рангпур,رنگپور شہر,রংপুর,ランプル,朗布尔市,랑푸르|25.74664|89.25166|BD
+Raojān,Raajan,Raajān,Raojan,Raozan,Rauzan|22.53511|91.91919|BD
+Saidpur,SPD,Syedpur,saiyadapura,সৈয়দপুর|25.77769|88.89169|BD
+Sakhipur|24.31988|90.16943|BD
+Sandwīp,Sandvip,Sandwip,Сандвип|22.51409|91.45491|BD
+Sarankhola,Dakshin Rajapur,Dakshin Rājāpur|22.31006|89.79113|BD
+Sarishābāri,Sarisabar,Sarisabari,Sarishabari,Sarsabari|24.75127|89.83126|BD
+Sātkania,Satkania|22.07639|92.04955|BD
+Sātkhira,Satkhira,Shatkhira|22.70817|89.07185|BD
+Sayani|23.79119|90.16972|BD
+Shāhzādpur,Sahzadpur,Shahzadpur|24.17687|89.5988|BD
+Sherpur|25.01881|90.01751|BD
+Shibganj,Shibgandzh,Sibganj,Шибгандж|25.00146|89.32266|BD
+Shibganj,Sibganj|24.68501|88.15638|BD
+Sirajganj,SAJ,Serajganj Municipality,Siradzhgandzh,Siranganj,Sirājganj,sirajaganja,Сираджгандж,সিরাজগঞ্জ|24.45771|89.70802|BD
+Sonārgaon,Sonargaon,Сонаргаон|23.65|90.61667|BD
+Swarpur|23.81786|90.1148|BD
+Sylhet,Jalalabad,Rajnagar,Rājnagar,Silet,Sileţ,Silhatas,Silhatta,Silkhet,Silot,Silôţ,Sreehatta,Srihotto,Srihôţţo,Szilhet,ZYL,cil'het,shiretto,silahata,sileta,silles,sylht,sylt,xi er he te shi,Силхет,Сілет,سلہٹ,سيلهت,سیلت,सिलहट,সিলেট,சில்ஹெட்,സിൽഹെറ്റ്,シレット,錫爾赫特市,실렛|24.89904|91.87198|BD
+Tāngāil,Tangail|24.24984|89.91655|BD
+Teknāf,Teknaaf,Teknaf|20.85829|92.29773|BD
+Thākurgaon,TKR,Thakurgaom,Thakurgaon,Thakus Gaon,Thākurgaom,Tkhakurgaon,Тхакургаон|26.03097|88.46989|BD
+Tungi,Tangi,Tongi,tangi,টঙ্গী|23.89154|90.40232|BD
+Tungipāra,Tongipara,Tungipara|22.89983|89.90326|BD
+Ujalpur,ujalapura,উজলপুর|23.80562|88.62444|BD
+Uttar Char Fasson,Dakshin Char Fasson,South Char Fashion|22.22647|90.71275|BD
+Cumilla (District),Cumilla,Comilla,Cumilla District,কুমিল্লা,কুমিল্লা জেলা|23.46827|91.17881|BD
+Feni (District),Feni,Feni District,ফেনী,ফেনী জেলা|23.02323|91.38408|BD
+Brahmanbaria (District),Brahmanbaria,Brahmanbaria District,ব্রাহ্মণবাড়িয়া,ব্রাহ্মণবাড়িয়া জেলা|23.95709|91.11193|BD
+Rangamati (District),Rangamati,Rangamati District,রাঙ্গামাটি,রাঙ্গামাটি জেলা|22.65561|92.17541|BD
+Noakhali (District),Noakhali,Noakhali District,নোয়াখালী,নোয়াখালী জেলা|22.86956|91.09940|BD
+Chandpur (District),Chandpur,Chandpur District,চাঁদপুর,চাঁদপুর জেলা|23.23326|90.67129|BD
+Lakshmipur (District),Lakshmipur,Laxmipur,Lakshmipur District,লক্ষ্মীপুর,লক্ষ্মীপুর জেলা|22.94248|90.84118|BD
+Chattogram (District),Chattogram,Chittagong,Chattogram District,চট্টগ্রাম,চট্টগ্রাম জেলা|22.33511|91.83407|BD
+Cox's Bazar (District),Cox's Bazar,Coxs Bazar,Coxsbazar,Cox's Bazar District,কক্সবাজার,কক্সবাজার জেলা|21.44316|91.97382|BD
+Khagrachhari (District),Khagrachhari,Khagrachari,Khagrachhari District,খাগড়াছড়ি,খাগড়াছড়ি জেলা|23.11929|91.98466|BD
+Bandarban (District),Bandarban,Bandarban District,বান্দরবান,বান্দরবান জেলা|22.19533|92.21838|BD
+Sirajganj (District),Sirajganj,Serajganj,Sirajganj District,সিরাজগঞ্জ,সিরাজগঞ্জ জেলা|24.45340|89.70068|BD
+Pabna (District),Pabna,Pabna District,পাবনা,পাবনা জেলা|23.99852|89.23364|BD
+Bogura (District),Bogura,Bogra,Bogura District,বগুড়া,বগুড়া জেলা|24.84652|89.37775|BD
+Rajshahi (District),Rajshahi,Rajshahi District,রাজশাহী,রাজশাহী জেলা|24.37230|88.56308|BD
+Natore (District),Natore,Natore District,নাটোর,নাটোর জেলা|24.42056|89.00028|BD
+Joypurhat (District),Joypurhat,Jaipurhat,Joypurhat District,জয়পুরহাট,জয়পুরহাট জেলা|25.09637|89.04004|BD
+Chapainababganj (District),Chapainababganj,Chapainababganj District,চাঁপাইনবাবগঞ্জ,চাঁপাইনবাবগঞ্জ জেলা|24.59650|88.27751|BD
+Naogaon (District),Naogaon,Naogaon District,নওগাঁ,নওগাঁ জেলা|24.83256|88.92485|BD
+Jashore (District),Jashore,Jessore,Jashore District,যশোর,যশোর জেলা|23.16643|89.20811|BD
+Satkhira (District),Satkhira,Satkhira District,সাতক্ষীরা,সাতক্ষীরা জেলা|22.71809|89.06870|BD
+Meherpur (District),Meherpur,Meherpur District,মেহেরপুর,মেহেরপুর জেলা|23.76221|88.63182|BD
+Narail (District),Narail,Narail District,নড়াইল,নড়াইল জেলা|23.17253|89.51267|BD
+Chuadanga (District),Chuadanga,Chuadanga District,চুয়াডাঙ্গা,চুয়াডাঙ্গা জেলা|23.64020|88.84184|BD
+Kushtia (District),Kushtia,Kushtia District,কুষ্টিয়া,কুষ্টিয়া জেলা|23.90126|89.12048|BD
+Magura (District),Magura,Magura District,মাগুরা,মাগুরা জেলা|23.48734|89.41996|BD
+Khulna (District),Khulna,Khulna District,খুলনা,খুলনা জেলা|22.81577|89.56868|BD
+Bagerhat (District),Bagerhat,Bagerhat District,বাগেরহাট,বাগেরহাট জেলা|22.65157|89.78594|BD
+Jhenaidah (District),Jhenaidah,Jhenaidah District,ঝিনাইদহ,ঝিনাইদহ জেলা|23.54482|89.15392|BD
+Jhalokati (District),Jhalokati,Jhalakati,Jhalokathi,Jhalokati District,ঝালকাঠি,ঝালকাঠি জেলা|22.64227|90.20039|BD
+Patuakhali (District),Patuakhali,Potuakhali,Patuakhali District,পটুয়াখালী,পটুয়াখালী জেলা|22.35963|90.32987|BD
+Pirojpur (District),Pirojpur,Perojpur,Pirojpur District,পিরোজপুর,পিরোজপুর জেলা|22.57814|89.99839|BD
+Barishal (District),Barishal,Barisal,Barishal District,বরিশাল,বরিশাল জেলা|22.70042|90.37316|BD
+Bhola (District),Bhola,Bhola District,ভোলা,ভোলা জেলা|22.68592|90.64818|BD
+Barguna (District),Barguna,Barguna District,বরগুনা,বরগুনা জেলা|22.15918|90.12558|BD
+Sylhet (District),Sylhet,Sylhet District,সিলেট,সিলেট জেলা|24.88980|91.86979|BD
+Moulvibazar (District),Moulvibazar,Maulvibazar,Moulvi Bazar,Moulvibazar District,মৌলভীবাজার,মৌলভীবাজার জেলা|24.48293|91.77742|BD
+Habiganj (District),Habiganj,Hobiganj,Habiganj District,হবিগঞ্জ,হবিগঞ্জ জেলা|24.37495|91.41553|BD
+Sunamganj (District),Sunamganj,Sunamganj District,সুনামগঞ্জ,সুনামগঞ্জ জেলা|25.06580|91.39501|BD
+Narsingdi (District),Narsingdi,Narsingdi District,নরসিংদী,নরসিংদী জেলা|23.93223|90.71541|BD
+Gazipur (District),Gazipur,Gazipur District,গাজীপুর,গাজীপুর জেলা|24.00229|90.42643|BD
+Shariatpur (District),Shariatpur,Shariatpur District,শরীয়তপুর,শরীয়তপুর জেলা|23.20602|90.34777|BD
+Narayanganj (District),Narayanganj,Narayangonj,Narayanganj District,নারায়ণগঞ্জ,নারায়ণগঞ্জ জেলা|23.63366|90.49648|BD
+Tangail (District),Tangail,Tangail District,টাঙ্গাইল,টাঙ্গাইল জেলা|24.26414|89.91803|BD
+Kishoreganj (District),Kishoreganj,Kishorganj,Kishoreganj District,কিশোরগঞ্জ,কিশোরগঞ্জ জেলা|24.44494|90.77657|BD
+Manikganj (District),Manikganj,Manikganj District,মানিকগঞ্জ,মানিকগঞ্জ জেলা|23.86023|90.00183|BD
+Dhaka (District),Dhaka,Dhaka District,ঢাকা,ঢাকা জেলা|23.71153|90.41115|BD
+Munshiganj (District),Munshiganj,Munshigonj,Munshiganj District,মুন্সিগঞ্জ,মুন্সিগঞ্জ জেলা|23.54357|90.53543|BD
+Rajbari (District),Rajbari,Rajbari District,রাজবাড়ী,রাজবাড়ী জেলা|23.75743|89.64447|BD
+Madaripur (District),Madaripur,Madaripur District,মাদারীপুর,মাদারীপুর জেলা|23.16410|90.18968|BD
+Gopalganj (District),Gopalganj,Gopalganj District,গোপালগঞ্জ,গোপালগঞ্জ জেলা|23.00509|89.82661|BD
+Faridpur (District),Faridpur,Faridpur District,ফরিদপুর,ফরিদপুর জেলা|23.60708|89.84294|BD
+Panchagarh (District),Panchagarh,Panchagar,Panchagarh District,পঞ্চগড়,পঞ্চগড় জেলা|26.34110|88.55416|BD
+Dinajpur (District),Dinajpur,Dinajpur District,দিনাজপুর,দিনাজপুর জেলা|25.62171|88.63545|BD
+Lalmonirhat (District),Lalmonirhat,Lalmonirhat District,লালমনিরহাট,লালমনিরহাট জেলা|25.91655|89.45324|BD
+Nilphamari (District),Nilphamari,Nilphamari District,নীলফামারী,নীলফামারী জেলা|25.93179|88.85601|BD
+Gaibandha (District),Gaibandha,Gaibanda,Gaibandha District,গাইবান্ধা,গাইবান্ধা জেলা|25.32875|89.52809|BD
+Thakurgaon (District),Thakurgaon,Thakurgoan,Thakurgaon District,ঠাকুরগাঁও,ঠাকুরগাঁও জেলা|26.03369|88.46168|BD
+Rangpur (District),Rangpur,Rangpur District,রংপুর,রংপুর জেলা|25.75581|89.24446|BD
+Kurigram (District),Kurigram,Kurigram District,কুড়িগ্রাম,কুড়িগ্রাম জেলা|25.80544|89.63617|BD
+Sherpur (District),Sherpur,Sherpur District,শেরপুর,শেরপুর জেলা|25.02049|90.01530|BD
+Mymensingh (District),Mymensingh,Mymensingh District,ময়মনসিংহ,ময়মনসিংহ জেলা|24.74657|90.40721|BD
+Jamalpur (District),Jamalpur,Jamalpur District,জামালপুর,জামালপুর জেলা|24.93753|89.93778|BD
+Netrakona (District),Netrakona,Netrakona District,নেত্রকোণা,নেত্রকোণা জেলা|24.87095|90.72789|BD
+Debidwar (Cumilla),Debidwar Upazila,Debidwar Cumilla,দেবিদ্বার|23.57975|90.99809|BD
+Barura (Cumilla),Barura Upazila,Barura Cumilla,বরুড়া|23.35688|91.04003|BD
+Brahmanpara (Cumilla),Brahmanpara Upazila,Brahmanpara Cumilla,ব্রাহ্মণপাড়া|23.64701|91.09596|BD
+Chandina (Cumilla),Chandina Upazila,Chandina Cumilla,চান্দিনা|23.44628|90.94482|BD
+Chauddagram (Cumilla),Chauddagram Upazila,Chauddagram Cumilla,চৌদ্দগ্রাম|23.22184|91.27969|BD
+Daudkandi (Cumilla),Daudkandi Upazila,Daudkandi Cumilla,দাউদকান্দি|23.50294|90.77310|BD
+Homna (Cumilla),Homna Upazila,Homna Cumilla,হোমনা|23.68000|90.81150|BD
+Laksam (Cumilla),Laksam Upazila,Laksam Cumilla,লাকসাম|23.23144|91.10488|BD
+Muradnagar (Cumilla),Muradnagar Upazila,Muradnagar Cumilla,মুরাদনগর|23.67810|90.94281|BD
+Nangalkot (Cumilla),Nangalkot Upazila,Nangalkot Cumilla,নাঙ্গলকোট|23.14025|91.20910|BD
+Adarsha Sadar (Cumilla),Adarsha Sadar Upazila,Adarsha Sadar Cumilla,কুমিল্লা আদর্শ সদর|23.47978|91.15675|BD
+Meghna (Cumilla),Meghna Upazila,Meghna Cumilla,মেঘনা|23.62584|90.69021|BD
+Manoharganj (Cumilla),Manoharganj Upazila,Manoharganj Cumilla,মনোহরগঞ্জ|23.13847|91.06671|BD
+Sadar Dakkhin (Cumilla),Sadar Dakkhin Upazila,Sadar Dakkhin Cumilla,সদর দক্ষিণ|23.38834|91.20221|BD
+Titas (Cumilla),Titas Upazila,Titas Cumilla,তিতাস|23.59091|90.79551|BD
+Burichang (Cumilla),Burichang Upazila,Burichang Cumilla,বুড়িচং|23.53518|91.11687|BD
+Lalmai (Cumilla),Lalmai Upazila,Lalmai Cumilla,লালমাই|23.29767|91.15944|BD
+Chhagalnaiya (Feni),Chhagalnaiya Upazila,Chhagalnaiya Feni,ছাগলনাইয়া|23.02017|91.50651|BD
+Feni Sadar (Feni),Feni Sadar Upazila,Feni Sadar Feni,ফেনী সদর|22.99071|91.41586|BD
+Sonagazi (Feni),Sonagazi Upazila,Sonagazi Feni,সোনাগাজী|22.85375|91.39688|BD
+Fulgazi (Feni),Fulgazi Upazila,Fulgazi Feni,ফুলগাজী|23.11847|91.44164|BD
+Parashuram (Feni),Parashuram Upazila,Parashuram Feni,পরশুরাম|23.20244|91.43849|BD
+Daganbhuiyan (Feni),Daganbhuiyan Upazila,Daganbhuiyan Feni,দাগনভূঞা|22.97203|91.29997|BD
+Brahmanbaria Sadar (Brahmanbaria),Brahmanbaria Sadar Upazila,Brahmanbaria Sadar Brahmanbaria,ব্রাহ্মণবাড়িয়া সদর|23.94993|91.11594|BD
+Kasba (Brahmanbaria),Kasba Upazila,Kasba Brahmanbaria,কসবা|23.76087|91.13132|BD
+Nasirnagar (Brahmanbaria),Nasirnagar Upazila,Nasirnagar Brahmanbaria,নাসিরনগর|24.18226|91.18712|BD
+Sarail (Brahmanbaria),Sarail Upazila,Sarail Brahmanbaria,সরাইল|24.10251|91.11324|BD
+Ashuganj (Brahmanbaria),Ashuganj Upazila,Ashuganj Brahmanbaria,আশুগঞ্জ|24.01814|91.01834|BD
+Akhaura (Brahmanbaria),Akhaura Upazila,Akhaura Brahmanbaria,আখাউড়া|23.84067|91.19019|BD
+Nabinagar (Brahmanbaria),Nabinagar Upazila,Nabinagar Brahmanbaria,নবীনগর|23.86327|90.97967|BD
+Banchharampur (Brahmanbaria),Banchharampur Upazila,Banchharampur Brahmanbaria,বাঞ্ছারামপুর|23.78053|90.80732|BD
+Bijoynagar (Brahmanbaria),Bijoynagar Upazila,Bijoynagar Brahmanbaria,বিজয়নগর|23.99153|91.22737|BD
+Rangamati Sadar (Rangamati),Rangamati Sadar Upazila,Rangamati Sadar Rangamati,রাঙ্গামাটি সদর|22.64512|92.20136|BD
+Kaptai (Rangamati),Kaptai Upazila,Kaptai Rangamati,কাপ্তাই|22.46237|92.20166|BD
+Kawkhali (Rangamati),Kawkhali Upazila,Kawkhali Rangamati,কাউখালী|22.62349|92.01227|BD
+Baghaichhari (Rangamati),Baghaichhari Upazila,Baghaichhari Rangamati,বাঘাইছড়ি|23.38281|92.23714|BD
+Barkal (Rangamati),Barkal Upazila,Barkal Rangamati,বরকল|22.83096|92.34613|BD
+Langadu (Rangamati),Langadu Upazila,Langadu Rangamati,লংগদু|22.97009|92.21666|BD
+Rajasthali (Rangamati),Rajasthali Upazila,Rajasthali Rangamati,রাজস্থলী|22.37158|92.24458|BD
+Belaichhari (Rangamati),Belaichhari Upazila,Belaichhari Rangamati,বিলাইছড়ি|22.25741|92.48314|BD
+Jurachhari (Rangamati),Jurachhari Upazila,Jurachhari Rangamati,জুরাছড়ি|22.55931|92.45550|BD
+Naniarchar (Rangamati),Naniarchar Upazila,Naniarchar Rangamati,নানিয়ারচর|22.83366|92.07264|BD
+Noakhali Sadar (Noakhali),Noakhali Sadar Upazila,Noakhali Sadar Noakhali,নোয়াখালী সদর|22.80833|91.04871|BD
+Companiganj (Noakhali),Companiganj Upazila,Companiganj Noakhali,কোম্পানীগঞ্জ|22.75866|91.30076|BD
+Begumganj (Noakhali),Begumganj Upazila,Begumganj Noakhali,বেগমগঞ্জ|22.93091|91.09426|BD
+Hatiya (Noakhali),Hatiya Upazila,Hatiya Noakhali,হাতিয়া|22.34816|91.09140|BD
+Subarnachar (Noakhali),Subarnachar Upazila,Subarnachar Noakhali,সুবর্ণচর|22.61923|91.15640|BD
+Kabirhat (Noakhali),Kabirhat Upazila,Kabirhat Noakhali,কবিরহাট|22.81088|91.19933|BD
+Senbag (Noakhali),Senbag Upazila,Senbag Noakhali,সেনবাগ|22.99064|91.21267|BD
+Chatkhil (Noakhali),Chatkhil Upazila,Chatkhil Noakhali,চাটখিল|23.05333|90.96372|BD
+Sonaimuri (Noakhali),Sonaimuri Upazila,Sonaimuri Noakhali,সোনাইমুড়ী|23.02629|91.07783|BD
+Haimchar (Chandpur),Haimchar Upazila,Haimchar Chandpur,হাইমচর|23.07661|90.61717|BD
+Kachua (Chandpur),Kachua Upazila,Kachua Chandpur,কচুয়া|23.35927|90.88289|BD
+Shahrasti (Chandpur),Shahrasti Upazila,Shahrasti Chandpur,শাহরাস্তি|23.20588|90.95692|BD
+Chandpur Sadar (Chandpur),Chandpur Sadar Upazila,Chandpur Sadar Chandpur,চাঁদপুর সদর|23.23175|90.65137|BD
+Matlab Dakkhin (Chandpur),Matlab Dakkhin Upazila,Matlab Dakkhin Chandpur,মতলব দক্ষিণ|23.34815|90.74731|BD
+Hajiganj (Chandpur),Hajiganj Upazila,Hajiganj Chandpur,হাজীগঞ্জ|23.25780|90.83748|BD
+Matlab Uttar (Chandpur),Matlab Uttar Upazila,Matlab Uttar Chandpur,মতলব উত্তর|23.41014|90.64106|BD
+Faridganj (Chandpur),Faridganj Upazila,Faridganj Chandpur,ফরিদগঞ্জ|23.14416|90.76190|BD
+Lakshmipur Sadar (Lakshmipur),Lakshmipur Sadar Upazila,Lakshmipur Sadar Lakshmipur,লক্ষ্মীপুর সদর|22.91127|90.84390|BD
+Kamalnagar (Lakshmipur),Kamalnagar Upazila,Kamalnagar Lakshmipur,কমলনগর|22.75744|90.85375|BD
+Raipur (Lakshmipur),Raipur Upazila,Raipur Lakshmipur,রায়পুর|23.00469|90.73153|BD
+Ramgati (Lakshmipur),Ramgati Upazila,Ramgati Lakshmipur,রামগতি|22.62490|90.92224|BD
+Ramganj (Lakshmipur),Ramganj Upazila,Ramganj Lakshmipur,রামগঞ্জ|23.09675|90.87273|BD
+Rangunia (Chattogram),Rangunia Upazila,Rangunia Chattogram,রাঙ্গুনিয়া|22.46618|92.06835|BD
+Sitakunda (Chattogram),Sitakunda Upazila,Sitakunda Chattogram,সীতাকুন্ড|22.54303|91.65690|BD
+Mirsarai (Chattogram),Mirsarai Upazila,Mirsarai Chattogram,মীরসরাই|22.80385|91.54756|BD
+Patiya (Chattogram),Patiya Upazila,Patiya Chattogram,পটিয়া|22.29314|91.98742|BD
+Sandwip (Chattogram),Sandwip Upazila,Sandwip Chattogram,সন্দ্বীপ|22.51062|91.45788|BD
+Banshkhali (Chattogram),Banshkhali Upazila,Banshkhali Chattogram,বাঁশখালী|22.01727|91.93810|BD
+Boalkhali (Chattogram),Boalkhali Upazila,Boalkhali Chattogram,বোয়ালখালী|22.37730|91.96622|BD
+Anwara (Chattogram),Anwara Upazila,Anwara Chattogram,আনোয়ারা|22.19757|91.87869|BD
+Chandanaish (Chattogram),Chandanaish Upazila,Chandanaish Chattogram,চন্দনাইশ|22.21240|92.06454|BD
+Satkania (Chattogram),Satkania Upazila,Satkania Chattogram,সাতকানিয়া|22.10593|92.05951|BD
+Lohagara (Chattogram),Lohagara Upazila,Lohagara Chattogram,লোহাগাড়া|21.98607|92.11205|BD
+Hathazari (Chattogram),Hathazari Upazila,Hathazari Chattogram,হাটহাজারী|22.52620|91.79785|BD
+Fatikchhari (Chattogram),Fatikchhari Upazila,Fatikchhari Chattogram,ফটিকছড়ি|22.75546|91.74887|BD
+Raozan (Chattogram),Raozan Upazila,Raozan Chattogram,রাউজান|22.51965|91.91728|BD
+Karnaphuli (Chattogram),Karnaphuli Upazila,Karnaphuli Chattogram,কর্ণফুলী|22.28720|91.84601|BD
+Coxs Bazar Sadar (Cox's Bazar),Coxs Bazar Sadar Upazila,Coxs Bazar Sadar Cox's Bazar,কক্সবাজার সদর|21.46611|92.01564|BD
+Chakaria (Cox's Bazar),Chakaria Upazila,Chakaria Cox's Bazar,চকরিয়া|21.74111|92.05173|BD
+Kutubdia (Cox's Bazar),Kutubdia Upazila,Kutubdia Cox's Bazar,কুতুবদিয়া|21.83801|91.86254|BD
+Ukhia (Cox's Bazar),Ukhia Upazila,Ukhia Cox's Bazar,উখিয়া|21.22806|92.11534|BD
+Maheshkhali (Cox's Bazar),Maheshkhali Upazila,Maheshkhali Cox's Bazar,মহেশখালী|21.60719|91.91956|BD
+Pekua (Cox's Bazar),Pekua Upazila,Pekua Cox's Bazar,পেকুয়া|21.81594|91.94474|BD
+Ramu (Cox's Bazar),Ramu Upazila,Ramu Cox's Bazar,রামু|21.43879|92.12036|BD
+Teknaf (Cox's Bazar),Teknaf Upazila,Teknaf Cox's Bazar,টেকনাফ|20.96925|92.23707|BD
+Khagrachhari Sadar (Khagrachhari),Khagrachhari Sadar Upazila,Khagrachhari Sadar Khagrachhari,খাগড়াছড়ি সদর|23.15840|91.99834|BD
+Dighinala (Khagrachhari),Dighinala Upazila,Dighinala Khagrachhari,দিঘীনালা|23.41580|92.05900|BD
+Panchhari (Khagrachhari),Panchhari Upazila,Panchhari Khagrachhari,পানছড়ি|23.34219|91.92459|BD
+Lakkhichhari (Khagrachhari),Lakkhichhari Upazila,Lakkhichhari Khagrachhari,লক্ষীছড়ি|22.78362|91.93108|BD
+Mahalchhari (Khagrachhari),Mahalchhari Upazila,Mahalchhari Khagrachhari,মহালছড়ি|22.98351|92.04945|BD
+Manikchhari (Khagrachhari),Manikchhari Upazila,Manikchhari Khagrachhari,মানিকছড়ি|22.85187|91.82678|BD
+Ramgarh (Khagrachhari),Ramgarh Upazila,Ramgarh Khagrachhari,রামগড়|22.95404|91.77613|BD
+Matiranga (Khagrachhari),Matiranga Upazila,Matiranga Khagrachhari,মাটিরাঙ্গা|23.16268|91.85491|BD
+Guimara (Khagrachhari),Guimara Upazila,Guimara Khagrachhari,গুইমারা|22.95816|91.92264|BD
+Bandarban Sadar (Bandarban),Bandarban Sadar Upazila,Bandarban Sadar Bandarban,বান্দরবান সদর|22.06546|92.23267|BD
+Alikadam (Bandarban),Alikadam Upazila,Alikadam Bandarban,আলীকদম|21.59619|92.40337|BD
+Naikkhongchhari (Bandarban),Naikkhongchhari Upazila,Naikkhongchhari Bandarban,নাইক্ষ্যংছড়ি|21.47140|92.24298|BD
+Rowangchhari (Bandarban),Rowangchhari Upazila,Rowangchhari Bandarban,রোয়াংছড়ি|22.19940|92.35191|BD
+Lama (Bandarban),Lama Upazila,Lama Bandarban,লামা|21.81029|92.21156|BD
+Ruma (Bandarban),Ruma Upazila,Ruma Bandarban,রুমা|22.00778|92.44855|BD
+Thanchi (Bandarban),Thanchi Upazila,Thanchi Bandarban,থানচি|21.64262|92.53326|BD
+Belkuchi (Sirajganj),Belkuchi Upazila,Belkuchi Sirajganj,বেলকুচি|24.29793|89.70148|BD
+Chouhali (Sirajganj),Chouhali Upazila,Chouhali Sirajganj,চৌহালি|24.13945|89.75744|BD
+Kamarkhanda (Sirajganj),Kamarkhanda Upazila,Kamarkhanda Sirajganj,কামারখন্দ|24.37751|89.64226|BD
+Kazipur (Sirajganj),Kazipur Upazila,Kazipur Sirajganj,কাজীপুর|24.67159|89.68891|BD
+Rayganj (Sirajganj),Rayganj Upazila,Rayganj Sirajganj,রায়গঞ্জ|24.49221|89.51526|BD
+Shahjadpur (Sirajganj),Shahjadpur Upazila,Shahjadpur Sirajganj,শাহজাদপুর|24.16297|89.63072|BD
+Sirajganj Sadar (Sirajganj),Sirajganj Sadar Upazila,Sirajganj Sadar Sirajganj,সিরাজগঞ্জ সদর|24.49427|89.68961|BD
+Tarash (Sirajganj),Tarash Upazila,Tarash Sirajganj,তাড়াশ|24.44537|89.35780|BD
+Ullapara (Sirajganj),Ullapara Upazila,Ullapara Sirajganj,উল্লাপাড়া|24.32785|89.51823|BD
+Sujanagar (Pabna),Sujanagar Upazila,Sujanagar Pabna,সুজানগর|23.89783|89.51401|BD
+Ishwardi (Pabna),Ishwardi Upazila,Ishwardi Pabna,ঈশ্বরদী|24.08017|89.09434|BD
+Bhangura (Pabna),Bhangura Upazila,Bhangura Pabna,ভাঙ্গুড়া|24.23893|89.39639|BD
+Pabna Sadar (Pabna),Pabna Sadar Upazila,Pabna Sadar Pabna,পাবনা সদর|23.99489|89.28112|BD
+Bera (Pabna),Bera Upazila,Bera Pabna,বেড়া|23.94252|89.65718|BD
+Atgharia (Pabna),Atgharia Upazila,Atgharia Pabna,আটঘরিয়া|24.10742|89.28275|BD
+Chatmohar (Pabna),Chatmohar Upazila,Chatmohar Pabna,চাটমোহর|24.22410|89.30322|BD
+Santhia (Pabna),Santhia Upazila,Santhia Pabna,সাঁথিয়া|24.04343|89.51590|BD
+Faridpur (Pabna),Faridpur Upazila,Faridpur Pabna,ফরিদপুর|24.15813|89.44948|BD
+Kahaloo (Bogura),Kahaloo Upazila,Kahaloo Bogura,কাহালু|24.83251|89.25142|BD
+Bogura Sadar (Bogura),Bogura Sadar Upazila,Bogura Sadar Bogura,বগুড়া সদর|24.89540|89.35605|BD
+Sariakandi (Bogura),Sariakandi Upazila,Sariakandi Bogura,সারিয়াকান্দি|24.87891|89.61656|BD
+Shajahanpur (Bogura),Shajahanpur Upazila,Shajahanpur Bogura,শাজাহানপুর|24.76022|89.37556|BD
+Dupchachia (Bogura),Dupchachia Upazila,Dupchachia Bogura,দুপচাচিঁয়া|24.88237|89.13984|BD
+Adamdighi (Bogura),Adamdighi Upazila,Adamdighi Bogura,আদমদিঘি|24.80009|89.05968|BD
+Nandigram (Bogura),Nandigram Upazila,Nandigram Bogura,নন্দিগ্রাম|24.68118|89.22716|BD
+Sonatala (Bogura),Sonatala Upazila,Sonatala Bogura,সোনাতলা|24.99736|89.51418|BD
+Dhunat (Bogura),Dhunat Upazila,Dhunat Bogura,ধুনট|24.68260|89.55016|BD
+Gabtali (Bogura),Gabtali Upazila,Gabtali Bogura,গাবতলী|24.88724|89.46483|BD
+Sherpur (Bogura),Sherpur Upazila,Sherpur Bogura,শেরপুর|24.62868|89.42257|BD
+Shibganj (Bogura),Shibganj Upazila,Shibganj Bogura,শিবগঞ্জ|25.01684|89.30649|BD
+Paba (Rajshahi),Paba Upazila,Paba Rajshahi,পবা|24.33813|88.59074|BD
+Durgapur (Rajshahi),Durgapur Upazila,Durgapur Rajshahi,দুর্গাপুর|24.46828|88.76090|BD
+Mohanpur (Rajshahi),Mohanpur Upazila,Mohanpur Rajshahi,মোহনপুর|24.55475|88.64079|BD
+Charghat (Rajshahi),Charghat Upazila,Charghat Rajshahi,চারঘাট|24.30119|88.77511|BD
+Puthia (Rajshahi),Puthia Upazila,Puthia Rajshahi,পুঠিয়া|24.41149|88.82736|BD
+Bagha (Rajshahi),Bagha Upazila,Bagha Rajshahi,বাঘা|24.20594|88.83400|BD
+Godagari (Rajshahi),Godagari Upazila,Godagari Rajshahi,গোদাগাড়ী|24.48315|88.41492|BD
+Tanore (Rajshahi),Tanore Upazila,Tanore Rajshahi,তানোর|24.61986|88.53091|BD
+Bagmara (Rajshahi),Bagmara Upazila,Bagmara Rajshahi,বাগমারা|24.59364|88.80923|BD
+Natore Sadar (Natore),Natore Sadar Upazila,Natore Sadar Natore,নাটোর সদর|24.39710|88.98996|BD
+Singra (Natore),Singra Upazila,Singra Natore,সিংড়া|24.52441|89.18431|BD
+Baraigram (Natore),Baraigram Upazila,Baraigram Natore,বড়াইগ্রাম|24.27324|89.14997|BD
+Bagatipara (Natore),Bagatipara Upazila,Bagatipara Natore,বাগাতিপাড়া|24.31325|88.94790|BD
+Lalpur (Natore),Lalpur Upazila,Lalpur Natore,লালপুর|24.19979|88.98572|BD
+Gurudaspur (Natore),Gurudaspur Upazila,Gurudaspur Natore,গুরুদাসপুর|24.37373|89.20539|BD
+Naldanga (Natore),Naldanga Upazila,Naldanga Natore,নলডাঙ্গা|24.50600|88.97561|BD
+Akkelpur (Joypurhat),Akkelpur Upazila,Akkelpur Joypurhat,আক্কেলপুর|24.93349|89.04203|BD
+Kalai (Joypurhat),Kalai Upazila,Kalai Joypurhat,কালাই|25.07808|89.19884|BD
+Khetlal (Joypurhat),Khetlal Upazila,Khetlal Joypurhat,ক্ষেতলাল|25.02339|89.11767|BD
+Panchbibi (Joypurhat),Panchbibi Upazila,Panchbibi Joypurhat,পাঁচবিবি|25.20498|89.07187|BD
+Joypurhat Sadar (Joypurhat),Joypurhat Sadar Upazila,Joypurhat Sadar Joypurhat,জয়পুরহাট সদর|25.10766|89.02145|BD
+Chapainawabganj Sadar (Chapainababganj),Chapainawabganj Sadar Upazila,Chapainawabganj Sadar Chapainababganj,চাঁপাইনবাবগঞ্জ সদর|24.56534|88.25807|BD
+Gomastapur (Chapainababganj),Gomastapur Upazila,Gomastapur Chapainababganj,গোমস্তাপুর|24.85857|88.35545|BD
+Nachole (Chapainababganj),Nachole Upazila,Nachole Chapainababganj,নাচোল|24.72706|88.39632|BD
+Bholahat (Chapainababganj),Bholahat Upazila,Bholahat Chapainababganj,ভোলাহাট|24.89722|88.20949|BD
+Shibganj (Chapainababganj),Shibganj Upazila,Shibganj Chapainababganj,শিবগঞ্জ|24.70502|88.15488|BD
+Mahadebpur (Naogaon),Mahadebpur Upazila,Mahadebpur Naogaon,মহাদেবপুর|24.92184|88.76366|BD
+Badalgachhi (Naogaon),Badalgachhi Upazila,Badalgachhi Naogaon,বদলগাছী|24.96745|88.94254|BD
+Patnitala (Naogaon),Patnitala Upazila,Patnitala Naogaon,পত্নিতলা|25.07753|88.71459|BD
+Dhamoirhat (Naogaon),Dhamoirhat Upazila,Dhamoirhat Naogaon,ধামইরহাট|25.13051|88.82416|BD
+Niamatpur (Naogaon),Niamatpur Upazila,Niamatpur Naogaon,নিয়ামতপুর|24.83046|88.55021|BD
+Manda (Naogaon),Manda Upazila,Manda Naogaon,মান্দা|24.74630|88.71199|BD
+Atrai (Naogaon),Atrai Upazila,Atrai Naogaon,আত্রাই|24.62478|88.98907|BD
+Raninagar (Naogaon),Raninagar Upazila,Raninagar Naogaon,রাণীনগর|24.71173|89.02015|BD
+Naogaon Sadar (Naogaon),Naogaon Sadar Upazila,Naogaon Sadar Naogaon,নওগাঁ সদর|24.81201|88.89803|BD
+Porsha (Naogaon),Porsha Upazila,Porsha Naogaon,পোরশা|24.99498|88.51737|BD
+Sapahar (Naogaon),Sapahar Upazila,Sapahar Naogaon,সাপাহার|25.11936|88.53072|BD
+Manirampur (Jashore),Manirampur Upazila,Manirampur Jashore,মণিরামপুর|23.00646|89.21986|BD
+Abhaynagar (Jashore),Abhaynagar Upazila,Abhaynagar Jashore,অভয়নগর|23.01770|89.41968|BD
+Bagharpara (Jashore),Bagharpara Upazila,Bagharpara Jashore,বাঘারপাড়া|23.24253|89.33539|BD
+Chaugachha (Jashore),Chaugachha Upazila,Chaugachha Jashore,চৌগাছা|23.26325|89.02329|BD
+Jhikargachha (Jashore),Jhikargachha Upazila,Jhikargachha Jashore,ঝিকরগাছা|23.06873|89.05428|BD
+Keshabpur (Jashore),Keshabpur Upazila,Keshabpur Jashore,কেশবপুর|22.88037|89.23153|BD
+Jashore Sadar (Jashore),Jashore Sadar Upazila,Jashore Sadar Jashore,যশোর সদর|23.18248|89.21886|BD
+Sharsha (Jashore),Sharsha Upazila,Sharsha Jashore,শার্শা|23.04479|88.94110|BD
+Ashashuni (Satkhira),Ashashuni Upazila,Ashashuni Satkhira,আশাশুনি|22.51925|89.18743|BD
+Debhata (Satkhira),Debhata Upazila,Debhata Satkhira,দেবহাটা|22.59652|89.01346|BD
+Kalaroa (Satkhira),Kalaroa Upazila,Kalaroa Satkhira,কলারোয়া|22.88034|89.03019|BD
+Satkhira Sadar (Satkhira),Satkhira Sadar Upazila,Satkhira Sadar Satkhira,সাতক্ষীরা সদর|22.72029|89.03827|BD
+Shyamnagar (Satkhira),Shyamnagar Upazila,Shyamnagar Satkhira,শ্যামনগর|22.01218|89.18060|BD
+Tala (Satkhira),Tala Upazila,Tala Satkhira,তালা|22.73990|89.21059|BD
+Kaliganj (Satkhira),Kaliganj Upazila,Kaliganj Satkhira,কালিগঞ্জ|22.44744|89.06238|BD
+Mujibnagar (Meherpur),Mujibnagar Upazila,Mujibnagar Meherpur,মুজিবনগর|23.66804|88.62067|BD
+Meherpur Sadar (Meherpur),Meherpur Sadar Upazila,Meherpur Sadar Meherpur,মেহেরপুর সদর|23.76528|88.66141|BD
+Gangni (Meherpur),Gangni Upazila,Gangni Meherpur,গাংনী|23.85742|88.77070|BD
+Narail Sadar (Narail),Narail Sadar Upazila,Narail Sadar Narail,নড়াইল সদর|23.15494|89.49510|BD
+Lohagara (Narail),Lohagara Upazila,Lohagara Narail,লোহাগড়া|23.20425|89.62418|BD
+Kalia (Narail),Kalia Upazila,Kalia Narail,কালিয়া|23.02925|89.64163|BD
+Chuadanga Sadar (Chuadanga),Chuadanga Sadar Upazila,Chuadanga Sadar Chuadanga,চুয়াডাঙ্গা সদর|23.58946|88.88545|BD
+Alamdanga (Chuadanga),Alamdanga Upazila,Alamdanga Chuadanga,আলমডাঙ্গা|23.72952|88.90825|BD
+Damurhuda (Chuadanga),Damurhuda Upazila,Damurhuda Chuadanga,দামুড়হুদা|23.59202|88.73978|BD
+Jibannagar (Chuadanga),Jibannagar Upazila,Jibannagar Chuadanga,জীবননগর|23.44298|88.85026|BD
+Kushtia Sadar (Kushtia),Kushtia Sadar Upazila,Kushtia Sadar Kushtia,কুষ্টিয়া সদর|23.82448|89.08979|BD
+Kumarkhali (Kushtia),Kumarkhali Upazila,Kumarkhali Kushtia,কুমারখালী|23.85818|89.21034|BD
+Khoksa (Kushtia),Khoksa Upazila,Khoksa Kushtia,খোকসা|23.81084|89.30040|BD
+Mirpur (Kushtia),Mirpur Upazila,Mirpur Kushtia,মিরপুর|23.89716|88.98617|BD
+Daulatpur (Kushtia),Daulatpur Upazila,Daulatpur Kushtia,দৌলতপুর|24.03426|88.83554|BD
+Bheramara (Kushtia),Bheramara Upazila,Bheramara Kushtia,ভেড়ামারা|24.05628|88.98116|BD
+Shalikha (Magura),Shalikha Upazila,Shalikha Magura,শালিখা|23.34769|89.35927|BD
+Sreepur (Magura),Sreepur Upazila,Sreepur Magura,শ্রীপুর|23.59766|89.42412|BD
+Magura Sadar (Magura),Magura Sadar Upazila,Magura Sadar Magura,মাগুরা সদর|23.45188|89.41243|BD
+Mohammadpur (Magura),Mohammadpur Upazila,Mohammadpur Magura,মহম্মদপুর|23.40009|89.55069|BD
+Paikgachha (Khulna),Paikgachha Upazila,Paikgachha Khulna,পাইকগাছা|22.59007|89.34020|BD
+Phultala (Khulna),Phultala Upazila,Phultala Khulna,ফুলতলা|22.94831|89.45417|BD
+Dighalia (Khulna),Dighalia Upazila,Dighalia Khulna,দিঘলিয়া|22.92151|89.55378|BD
+Rupsa (Khulna),Rupsa Upazila,Rupsa Khulna,রূপসা|22.81923|89.63623|BD
+Terokhada (Khulna),Terokhada Upazila,Terokhada Khulna,তেরখাদা|22.91397|89.65512|BD
+Dumuria (Khulna),Dumuria Upazila,Dumuria Khulna,ডুমুরিয়া|22.80576|89.39803|BD
+Batiaghata (Khulna),Batiaghata Upazila,Batiaghata Khulna,বটিয়াঘাটা|22.71334|89.51492|BD
+Dacope (Khulna),Dacope Upazila,Dacope Khulna,দাকোপ|22.24203|89.52638|BD
+Koyra (Khulna),Koyra Upazila,Koyra Khulna,কয়রা|22.07788|89.39506|BD
+Fakirhat (Bagerhat),Fakirhat Upazila,Fakirhat Bagerhat,ফকিরহাট|22.74262|89.66610|BD
+Bagerhat Sadar (Bagerhat),Bagerhat Sadar Upazila,Bagerhat Sadar Bagerhat,বাগেরহাট সদর|22.67613|89.76268|BD
+Mollahat (Bagerhat),Mollahat Upazila,Mollahat Bagerhat,মোল্লাহাট|22.88418|89.77299|BD
+Sharankhola (Bagerhat),Sharankhola Upazila,Sharankhola Bagerhat,শরণখোলা|22.06309|89.82172|BD
+Rampal (Bagerhat),Rampal Upazila,Rampal Bagerhat,রামপাল|22.59031|89.65136|BD
+Morelganj (Bagerhat),Morelganj Upazila,Morelganj Bagerhat,মোড়েলগঞ্জ|22.48332|89.83423|BD
+Kachua (Bagerhat),Kachua Upazila,Kachua Bagerhat,কচুয়া|22.65214|89.87395|BD
+Mongla (Bagerhat),Mongla Upazila,Mongla Bagerhat,মোংলা|22.11654|89.65967|BD
+Chitalmari (Bagerhat),Chitalmari Upazila,Chitalmari Bagerhat,চিতলমারী|22.81114|89.86525|BD
+Jhenaidah Sadar (Jhenaidah),Jhenaidah Sadar Upazila,Jhenaidah Sadar Jhenaidah,ঝিনাইদহ সদর|23.51639|89.15753|BD
+Shailkupa (Jhenaidah),Shailkupa Upazila,Shailkupa Jhenaidah,শৈলকুপা|23.66362|89.24262|BD
+Harinakundu (Jhenaidah),Harinakundu Upazila,Harinakundu Jhenaidah,হরিণাকুন্ডু|23.64351|89.07687|BD
+Kaliganj (Jhenaidah),Kaliganj Upazila,Kaliganj Jhenaidah,কালীগঞ্জ|23.36960|89.15233|BD
+Kotchandpur (Jhenaidah),Kotchandpur Upazila,Kotchandpur Jhenaidah,কোটচাঁদপুর|23.44497|89.00142|BD
+Maheshpur (Jhenaidah),Maheshpur Upazila,Maheshpur Jhenaidah,মহেশপুর|23.32017|88.85970|BD
+Jhalokathi Sadar (Jhalokati),Jhalokathi Sadar Upazila,Jhalokathi Sadar Jhalokati,ঝালকাঠি সদর|22.67978|90.19275|BD
+Kanthalia (Jhalokati),Kanthalia Upazila,Kanthalia Jhalokati,কাঠালিয়া|22.41941|90.10206|BD
+Nalchhity (Jhalokati),Nalchhity Upazila,Nalchhity Jhalokati,নলছিটি|22.60103|90.27149|BD
+Rajapur (Jhalokati),Rajapur Upazila,Rajapur Jhalokati,রাজাপুর|22.54966|90.13094|BD
+Bauphal (Patuakhali),Bauphal Upazila,Bauphal Patuakhali,বাউফল|22.43735|90.54649|BD
+Patuakhali Sadar (Patuakhali),Patuakhali Sadar Upazila,Patuakhali Sadar Patuakhali,পটুয়াখালী সদর|22.33453|90.32931|BD
+Dumki (Patuakhali),Dumki Upazila,Dumki Patuakhali,দুমকি|22.44825|90.37305|BD
+Dashmina (Patuakhali),Dashmina Upazila,Dashmina Patuakhali,দশমিনা|22.25076|90.55429|BD
+Kalapara (Patuakhali),Kalapara Upazila,Kalapara Patuakhali,কলাপাড়া|21.93371|90.22169|BD
+Mirzaganj (Patuakhali),Mirzaganj Upazila,Mirzaganj Patuakhali,মির্জাগঞ্জ|22.35551|90.21741|BD
+Galachipa (Patuakhali),Galachipa Upazila,Galachipa Patuakhali,গলাচিপা|22.14781|90.46052|BD
+Rangabali (Patuakhali),Rangabali Upazila,Rangabali Patuakhali,রাঙ্গাবালী|21.93162|90.43046|BD
+Pirojpur Sadar (Pirojpur),Pirojpur Sadar Upazila,Pirojpur Sadar Pirojpur,পিরোজপুর সদর|22.60920|89.97935|BD
+Nazirpur (Pirojpur),Nazirpur Upazila,Nazirpur Pirojpur,নাজিরপুর|22.76994|89.97482|BD
+Kawkhali (Pirojpur),Kawkhali Upazila,Kawkhali Pirojpur,কাউখালী|22.60625|90.05726|BD
+Indurkani (Pirojpur),Indurkani Upazila,Indurkani Pirojpur,ইন্দুরকানী|22.46621|89.96525|BD
+Bhandaria (Pirojpur),Bhandaria Upazila,Bhandaria Pirojpur,ভান্ডারিয়া|22.45182|90.01975|BD
+Mathbaria (Pirojpur),Mathbaria Upazila,Mathbaria Pirojpur,মঠবাড়ীয়া|22.28291|89.94928|BD
+Nesarabad (Swarupkathi) (Pirojpur),Nesarabad (Swarupkathi) Upazila,Nesarabad (Swarupkathi) Pirojpur,নেছারাবাদ|22.72142|90.08564|BD
+Barishal Sadar (Kotwali) (Barishal),Barishal Sadar (Kotwali) Upazila,Barishal Sadar (Kotwali) Barishal,বরিশাল সদর|22.71481|90.40960|BD
+Bakerganj (Barishal),Bakerganj Upazila,Bakerganj Barishal,বাকেরগঞ্জ|22.55478|90.39007|BD
+Babuganj (Barishal),Babuganj Upazila,Babuganj Barishal,বাবুগঞ্জ|22.82462|90.31273|BD
+Ujirpur (Barishal),Ujirpur Upazila,Ujirpur Barishal,উজিরপুর|22.86575|90.16497|BD
+Banaripara (Barishal),Banaripara Upazila,Banaripara Barishal,বানারীপাড়া|22.81119|90.12917|BD
+Gaurnadi (Barishal),Gaurnadi Upazila,Gaurnadi Barishal,গৌরনদী|22.96982|90.24285|BD
+Agailjhara (Barishal),Agailjhara Upazila,Agailjhara Barishal,আগৈলঝাড়া|22.96764|90.14047|BD
+Mehendiganj (Barishal),Mehendiganj Upazila,Mehendiganj Barishal,মেহেন্দিগঞ্জ|22.81597|90.51901|BD
+Muladi (Barishal),Muladi Upazila,Muladi Barishal,মুলাদী|22.95515|90.37600|BD
+Hijla (Barishal),Hijla Upazila,Hijla Barishal,হিজলা|22.96280|90.55182|BD
+Bhola Sadar (Bhola),Bhola Sadar Upazila,Bhola Sadar Bhola,ভোলা সদর|22.70724|90.63054|BD
+Borhanuddin (Bhola),Borhanuddin Upazila,Borhanuddin Bhola,বোরহান উদ্দিন|22.48541|90.71538|BD
+Charfasson (Bhola),Charfasson Upazila,Charfasson Bhola,চরফ্যাশন|22.04486|90.72460|BD
+Daulatkhan (Bhola),Daulatkhan Upazila,Daulatkhan Bhola,দৌলতখান|22.64209|90.74548|BD
+Monpura (Bhola),Monpura Upazila,Monpura Bhola,মনপুরা|22.22217|90.94308|BD
+Tazumuddin (Bhola),Tazumuddin Upazila,Tazumuddin Bhola,তজুমদ্দিন|22.45255|90.85982|BD
+Lalmohan (Bhola),Lalmohan Upazila,Lalmohan Bhola,লালমোহন|22.30234|90.77137|BD
+Amtali (Barguna),Amtali Upazila,Amtali Barguna,আমতলী|22.14650|90.27004|BD
+Barguna Sadar (Barguna),Barguna Sadar Upazila,Barguna Sadar Barguna,বরগুনা সদর|22.12685|90.10170|BD
+Betagi (Barguna),Betagi Upazila,Betagi Barguna,বেতাগী|22.34819|90.14936|BD
+Bamna (Barguna),Bamna Upazila,Bamna Barguna,বামনা|22.27233|90.05730|BD
+Patharghata (Barguna),Patharghata Upazila,Patharghata Barguna,পাথরঘাটা|22.08968|89.95943|BD
+Taltali (Barguna),Taltali Upazila,Taltali Barguna,তালতলি|21.96759|90.10059|BD
+Balaganj (Sylhet),Balaganj Upazila,Balaganj Sylhet,বালাগঞ্জ|24.68865|91.82992|BD
+Beanibazar (Sylhet),Beanibazar Upazila,Beanibazar Sylhet,বিয়ানীবাজার|24.84935|92.15957|BD
+Bishwanath (Sylhet),Bishwanath Upazila,Bishwanath Sylhet,বিশ্বনাথ|24.83471|91.72814|BD
+Companiganj (Sylhet),Companiganj Upazila,Companiganj Sylhet,কোম্পানীগঞ্জ|25.07992|91.77310|BD
+Fenchuganj (Sylhet),Fenchuganj Upazila,Fenchuganj Sylhet,ফেঞ্চুগঞ্জ|24.69358|91.96304|BD
+Golapganj (Sylhet),Golapganj Upazila,Golapganj Sylhet,গোলাপগঞ্জ|24.81048|92.01838|BD
+Gowainghat (Sylhet),Gowainghat Upazila,Gowainghat Sylhet,গোয়াইনঘাট|25.08145|91.95896|BD
+Jaintapur (Sylhet),Jaintapur Upazila,Jaintapur Sylhet,জৈন্তাপুর|25.05799|92.10451|BD
+Kanaighat (Sylhet),Kanaighat Upazila,Kanaighat Sylhet,কানাইঘাট|24.99322|92.21912|BD
+Sylhet Sadar (Sylhet),Sylhet Sadar Upazila,Sylhet Sadar Sylhet,সিলেট সদর|24.94434|91.84586|BD
+Zakiganj (Sylhet),Zakiganj Upazila,Zakiganj Sylhet,জকিগঞ্জ|24.92532|92.36786|BD
+Dakkhin Surma (Sylhet),Dakkhin Surma Upazila,Dakkhin Surma Sylhet,দক্ষিণ সুরমা|24.81712|91.87713|BD
+Osmaninagar (Sylhet),Osmaninagar Upazila,Osmaninagar Sylhet,ওসমানী নগর|24.70336|91.73195|BD
+Baralekha (Moulvibazar),Baralekha Upazila,Baralekha Moulvibazar,বড়লেখা|24.70855|92.17635|BD
+Kamalganj (Moulvibazar),Kamalganj Upazila,Kamalganj Moulvibazar,কমলগঞ্জ|24.31685|91.86015|BD
+Kulaura (Moulvibazar),Kulaura Upazila,Kulaura Moulvibazar,কুলাউড়া|24.48997|92.01511|BD
+Moulvibazar Sadar (Moulvibazar),Moulvibazar Sadar Upazila,Moulvibazar Sadar Moulvibazar,মৌলভীবাজার সদর|24.49940|91.71317|BD
+Rajnagar (Moulvibazar),Rajnagar Upazila,Rajnagar Moulvibazar,রাজনগর|24.56523|91.86352|BD
+Sreemangal (Moulvibazar),Sreemangal Upazila,Sreemangal Moulvibazar,শ্রীমঙ্গল|24.30221|91.69902|BD
+Juri (Moulvibazar),Juri Upazila,Juri Moulvibazar,জুড়ী|24.55392|92.14518|BD
+Nabiganj (Habiganj),Nabiganj Upazila,Nabiganj Habiganj,নবীগঞ্জ|24.57072|91.54819|BD
+Bahubal (Habiganj),Bahubal Upazila,Bahubal Habiganj,বাহুবল|24.36139|91.54464|BD
+Ajmiriganj (Habiganj),Ajmiriganj Upazila,Ajmiriganj Habiganj,আজমিরীগঞ্জ|24.55351|91.28139|BD
+Baniachong (Habiganj),Baniachong Upazila,Baniachong Habiganj,বানিয়াচং|24.49883|91.36686|BD
+Lakhai (Habiganj),Lakhai Upazila,Lakhai Habiganj,লাখাই|24.29851|91.26089|BD
+Chunarughat (Habiganj),Chunarughat Upazila,Chunarughat Habiganj,চুনারুঘাট|24.18000|91.51582|BD
+Habiganj Sadar (Habiganj),Habiganj Sadar Upazila,Habiganj Sadar Habiganj,হবিগঞ্জ সদর|24.35093|91.41578|BD
+Madhabpur (Habiganj),Madhabpur Upazila,Madhabpur Habiganj,মাধবপুর|24.12036|91.33739|BD
+Sunamganj Sadar (Sunamganj),Sunamganj Sadar Upazila,Sunamganj Sadar Sunamganj,সুনামগঞ্জ সদর|25.05388|91.39998|BD
+Shantiganj (Sunamganj),Shantiganj Upazila,Shantiganj Sunamganj,শান্তিগঞ্জ|24.91238|91.40778|BD
+Bishwambharpur (Sunamganj),Bishwambharpur Upazila,Bishwambharpur Sunamganj,বিশ্বম্ভরপুর|25.10888|91.31524|BD
+Chhatak (Sunamganj),Chhatak Upazila,Chhatak Sunamganj,ছাতক|24.94892|91.61454|BD
+Jagannathpur (Sunamganj),Jagannathpur Upazila,Jagannathpur Sunamganj,জগন্নাথপুর|24.75017|91.55672|BD
+Dowarabazar (Sunamganj),Dowarabazar Upazila,Dowarabazar Sunamganj,দোয়ারাবাজার|25.07165|91.56119|BD
+Tahirpur (Sunamganj),Tahirpur Upazila,Tahirpur Sunamganj,তাহিরপুর|25.12901|91.16370|BD
+Dharmapasha (Sunamganj),Dharmapasha Upazila,Dharmapasha Sunamganj,ধর্মপাশা|24.94425|91.06380|BD
+Jamalganj (Sunamganj),Jamalganj Upazila,Jamalganj Sunamganj,জামালগঞ্জ|24.95589|91.20326|BD
+Shalla (Sunamganj),Shalla Upazila,Shalla Sunamganj,শাল্লা|24.68747|91.25886|BD
+Derai (Sunamganj),Derai Upazila,Derai Sunamganj,দিরাই|24.78742|91.33608|BD
+Belabo (Narsingdi),Belabo Upazila,Belabo Narsingdi,বেলাবো|24.10146|90.84873|BD
+Manohardi (Narsingdi),Manohardi Upazila,Manohardi Narsingdi,মনোহরদী|24.16080|90.73076|BD
+Narsingdi Sadar (Narsingdi),Narsingdi Sadar Upazila,Narsingdi Sadar Narsingdi,নরসিংদী সদর|23.86912|90.70802|BD
+Palash (Narsingdi),Palash Upazila,Palash Narsingdi,পলাশ|23.95637|90.64991|BD
+Raipura (Narsingdi),Raipura Upazila,Raipura Narsingdi,রায়পুরা|23.96195|90.87209|BD
+Shibpur (Narsingdi),Shibpur Upazila,Shibpur Narsingdi,শিবপুর|24.02765|90.74701|BD
+Kaliganj (Gazipur),Kaliganj Upazila,Kaliganj Gazipur,কালীগঞ্জ|23.96482|90.55523|BD
+Kaliakair (Gazipur),Kaliakair Upazila,Kaliakair Gazipur,কালিয়াকৈর|24.10221|90.26555|BD
+Kapasia (Gazipur),Kapasia Upazila,Kapasia Gazipur,কাপাসিয়া|24.14779|90.60046|BD
+Gazipur Sadar (Gazipur),Gazipur Sadar Upazila,Gazipur Sadar Gazipur,গাজীপুর সদর|24.08486|90.42476|BD
+Sreepur (Gazipur),Sreepur Upazila,Sreepur Gazipur,শ্রীপুর|24.20581|90.44363|BD
+Shariatpur Sadar (Shariatpur),Shariatpur Sadar Upazila,Shariatpur Sadar Shariatpur,শরিয়তপুর সদর|23.21884|90.31670|BD
+Naria (Shariatpur),Naria Upazila,Naria Shariatpur,নড়িয়া|23.30576|90.42766|BD
+Zajira (Shariatpur),Zajira Upazila,Zajira Shariatpur,জাজিরা|23.36558|90.32369|BD
+Gosairhat (Shariatpur),Gosairhat Upazila,Gosairhat Shariatpur,গোসাইরহাট|23.08168|90.45695|BD
+Bhedarganj (Shariatpur),Bhedarganj Upazila,Bhedarganj Shariatpur,ভেদরগঞ্জ|23.24774|90.51357|BD
+Damudya (Shariatpur),Damudya Upazila,Damudya Shariatpur,ডামুড্যা|23.13990|90.42264|BD
+Araihazar (Narayanganj),Araihazar Upazila,Araihazar Narayanganj,আড়াইহাজার|23.76432|90.66936|BD
+Bandar (Narayanganj),Bandar Upazila,Bandar Narayanganj,বন্দর|23.64094|90.54551|BD
+Narayanganj Sadar (Narayanganj),Narayanganj Sadar Upazila,Narayanganj Sadar Narayanganj,নারায়নগঞ্জ সদর|23.61270|90.46967|BD
+Rupganj (Narayanganj),Rupganj Upazila,Rupganj Narayanganj,রূপগঞ্জ|23.81243|90.54003|BD
+Sonargaon (Narayanganj),Sonargaon Upazila,Sonargaon Narayanganj,সোনারগাঁ|23.67465|90.59430|BD
+Basail (Tangail),Basail Upazila,Basail Tangail,বাসাইল|24.23384|90.04024|BD
+Bhuanpur (Tangail),Bhuanpur Upazila,Bhuanpur Tangail,ভুয়াপুর|24.47720|89.81589|BD
+Delduar (Tangail),Delduar Upazila,Delduar Tangail,দেলদুয়ার|24.14751|89.93896|BD
+Ghatail (Tangail),Ghatail Upazila,Ghatail Tangail,ঘাটাইল|24.47370|90.05305|BD
+Gopalpur (Tangail),Gopalpur Upazila,Gopalpur Tangail,গোপালপুর|24.57242|89.90182|BD
+Madhupur (Tangail),Madhupur Upazila,Madhupur Tangail,মধুপুর|24.65013|90.06228|BD
+Mirzapur (Tangail),Mirzapur Upazila,Mirzapur Tangail,মির্জাপুর|24.11806|90.10720|BD
+Nagarpur (Tangail),Nagarpur Upazila,Nagarpur Tangail,নাগরপুর|24.05063|89.87547|BD
+Sakhipur (Tangail),Sakhipur Upazila,Sakhipur Tangail,সখিপুর|24.30626|90.17486|BD
+Tangail Sadar (Tangail),Tangail Sadar Upazila,Tangail Sadar Tangail,টাঙ্গাইল সদর|24.25962|89.86705|BD
+Kalihati (Tangail),Kalihati Upazila,Kalihati Tangail,কালিহাতী|24.35969|89.94674|BD
+Dhanbari (Tangail),Dhanbari Upazila,Dhanbari Tangail,ধনবাড়ী|24.68753|89.93350|BD
+Itna (Kishoreganj),Itna Upazila,Itna Kishoreganj,ইটনা|24.55093|91.08405|BD
+Katiadi (Kishoreganj),Katiadi Upazila,Katiadi Kishoreganj,কটিয়াদী|24.29522|90.82085|BD
+Bhairab (Kishoreganj),Bhairab Upazila,Bhairab Kishoreganj,ভৈরব|24.10221|90.98120|BD
+Tarail (Kishoreganj),Tarail Upazila,Tarail Kishoreganj,তাড়াইল|24.55087|90.89054|BD
+Hossainpur (Kishoreganj),Hossainpur Upazila,Hossainpur Kishoreganj,হোসেনপুর|24.44833|90.66335|BD
+Pakundia (Kishoreganj),Pakundia Upazila,Pakundia Kishoreganj,পাকুন্দিয়া|24.32149|90.69366|BD
+Kuliarchar (Kishoreganj),Kuliarchar Upazila,Kuliarchar Kishoreganj,কুলিয়ারচর|24.15311|90.88661|BD
+Kishoreganj Sadar (Kishoreganj),Kishoreganj Sadar Upazila,Kishoreganj Sadar Kishoreganj,কিশোরগঞ্জ সদর|24.42595|90.78326|BD
+Karimganj (Kishoreganj),Karimganj Upazila,Karimganj Kishoreganj,করিমগঞ্জ|24.45434|90.89635|BD
+Bajitpur (Kishoreganj),Bajitpur Upazila,Bajitpur Kishoreganj,বাজিতপুর|24.22662|90.94846|BD
+Austagram (Kishoreganj),Austagram Upazila,Austagram Kishoreganj,অষ্টগ্রাম|24.32359|91.12250|BD
+Mithamain (Kishoreganj),Mithamain Upazila,Mithamain Kishoreganj,মিঠামইন|24.43315|91.11090|BD
+Nikli (Kishoreganj),Nikli Upazila,Nikli Kishoreganj,নিকলী|24.33828|90.96094|BD
+Harirampur (Manikganj),Harirampur Upazila,Harirampur Manikganj,হরিরামপুর|23.72067|89.94588|BD
+Saturia (Manikganj),Saturia Upazila,Saturia Manikganj,সাটুরিয়া|23.95848|90.00104|BD
+Manikganj Sadar (Manikganj),Manikganj Sadar Upazila,Manikganj Sadar Manikganj,মানিকগঞ্জ সদর|23.83666|90.02995|BD
+Ghior (Manikganj),Ghior Upazila,Ghior Manikganj,ঘিওর|23.87441|89.90388|BD
+Shibalay (Manikganj),Shibalay Upazila,Shibalay Manikganj,শিবালয়|23.83837|89.81083|BD
+Daulatpur (Manikganj),Daulatpur Upazila,Daulatpur Manikganj,দৌলতপুর|23.95619|89.79864|BD
+Singair (Manikganj),Singair Upazila,Singair Manikganj,সিংগাইর|23.78336|90.15404|BD
+Savar (Dhaka),Savar Upazila,Savar Dhaka,সাভার|23.87995|90.28057|BD
+Dhamrai (Dhaka),Dhamrai Upazila,Dhamrai Dhaka,ধামরাই|23.93898|90.14080|BD
+Keraniganj (Dhaka),Keraniganj Upazila,Keraniganj Dhaka,কেরাণীগঞ্জ|23.69433|90.34366|BD
+Nawabganj (Dhaka),Nawabganj Upazila,Nawabganj Dhaka,নবাবগঞ্জ|23.67243|90.16080|BD
+Dohar (Dhaka),Dohar Upazila,Dohar Dhaka,দোহার|23.60158|90.10841|BD
+Munshiganj Sadar (Munshiganj),Munshiganj Sadar Upazila,Munshiganj Sadar Munshiganj,মুন্সিগঞ্জ সদর|23.48747|90.52607|BD
+Sreenagar (Munshiganj),Sreenagar Upazila,Sreenagar Munshiganj,শ্রীনগর|23.54637|90.26358|BD
+Sirajdikhan (Munshiganj),Sirajdikhan Upazila,Sirajdikhan Munshiganj,সিরাজদিখান|23.59764|90.35802|BD
+Louhajang (Munshiganj),Louhajang Upazila,Louhajang Munshiganj,লৌহজং|23.46916|90.34353|BD
+Gazaria (Munshiganj),Gazaria Upazila,Gazaria Munshiganj,গজারিয়া|23.54723|90.62902|BD
+Tongibari (Munshiganj),Tongibari Upazila,Tongibari Munshiganj,টংগীবাড়ি|23.47479|90.45275|BD
+Rajbari Sadar (Rajbari),Rajbari Sadar Upazila,Rajbari Sadar Rajbari,রাজবাড়ী সদর|23.71718|89.65606|BD
+Goalanda (Rajbari),Goalanda Upazila,Goalanda Rajbari,গোয়ালন্দ|23.75576|89.76519|BD
+Pangsha (Rajbari),Pangsha Upazila,Pangsha Rajbari,পাংশা|23.78899|89.38778|BD
+Baliakandi (Rajbari),Baliakandi Upazila,Baliakandi Rajbari,বালিয়াকান্দি|23.65064|89.55170|BD
+Kalukhali (Rajbari),Kalukhali Upazila,Kalukhali Rajbari,কালুখালী|23.74188|89.47528|BD
+Madaripur Sadar (Madaripur),Madaripur Sadar Upazila,Madaripur Sadar Madaripur,মাদারীপুর সদর|23.19122|90.17840|BD
+Shibchar (Madaripur),Shibchar Upazila,Shibchar Madaripur,শিবচর|23.37320|90.17595|BD
+Kalkini (Madaripur),Kalkini Upazila,Kalkini Madaripur,কালকিনি|23.06702|90.28068|BD
+Rajoir (Madaripur),Rajoir Upazila,Rajoir Madaripur,রাজৈর|23.20208|90.03857|BD
+Gopalganj Sadar (Gopalganj),Gopalganj Sadar Upazila,Gopalganj Sadar Gopalganj,গোপালগঞ্জ সদর|23.06056|89.84767|BD
+Kashiani (Gopalganj),Kashiani Upazila,Kashiani Gopalganj,কাশিয়ানী|23.19131|89.79519|BD
+Tungipara (Gopalganj),Tungipara Upazila,Tungipara Gopalganj,টুংগীপাড়া|22.92359|89.90224|BD
+Kotalipara (Gopalganj),Kotalipara Upazila,Kotalipara Gopalganj,কোটালীপাড়া|23.01052|90.02020|BD
+Muksudpur (Gopalganj),Muksudpur Upazila,Muksudpur Gopalganj,মুকসুদপুর|23.26615|89.91576|BD
+Faridpur Sadar (Faridpur),Faridpur Sadar Upazila,Faridpur Sadar Faridpur,ফরিদপুর সদর|23.59743|89.81272|BD
+Alfadanga (Faridpur),Alfadanga Upazila,Alfadanga Faridpur,আলফাডাঙ্গা|23.29513|89.67033|BD
+Boalmari (Faridpur),Boalmari Upazila,Boalmari Faridpur,বোয়ালমারী|23.39868|89.69242|BD
+Sadarpur (Faridpur),Sadarpur Upazila,Sadarpur Faridpur,সদরপুর|23.49841|90.05093|BD
+Nagarkanda (Faridpur),Nagarkanda Upazila,Nagarkanda Faridpur,নগরকান্দা|23.43433|89.89562|BD
+Bhanga (Faridpur),Bhanga Upazila,Bhanga Faridpur,ভাঙ্গা|23.38910|90.01000|BD
+Char Bhadrasan (Faridpur),Char Bhadrasan Upazila,Char Bhadrasan Faridpur,চরভদ্রাসন|23.59005|89.98013|BD
+Madhukhali (Faridpur),Madhukhali Upazila,Madhukhali Faridpur,মধুখালী|23.54110|89.61113|BD
+Saltha (Faridpur),Saltha Upazila,Saltha Faridpur,সালথা|23.41804|89.80079|BD
+Panchagarh Sadar (Panchagarh),Panchagarh Sadar Upazila,Panchagarh Sadar Panchagarh,পঞ্চগড় সদর|26.36478|88.59109|BD
+Debiganj (Panchagarh),Debiganj Upazila,Debiganj Panchagarh,দেবীগঞ্জ|26.12695|88.71737|BD
+Boda (Panchagarh),Boda Upazila,Boda Panchagarh,বোদা|26.23503|88.61882|BD
+Atowari (Panchagarh),Atowari Upazila,Atowari Panchagarh,আটোয়ারী|26.25082|88.42460|BD
+Tentulia (Panchagarh),Tentulia Upazila,Tentulia Panchagarh,তেতুলিয়া|26.51251|88.43058|BD
+Nababganj (Dinajpur),Nababganj Upazila,Nababganj Dinajpur,নবাবগঞ্জ|25.42089|89.09056|BD
+Birganj (Dinajpur),Birganj Upazila,Birganj Dinajpur,বীরগঞ্জ|25.92942|88.62578|BD
+Ghoraghat (Dinajpur),Ghoraghat Upazila,Ghoraghat Dinajpur,ঘোড়াঘাট|25.28733|89.21475|BD
+Birampur (Dinajpur),Birampur Upazila,Birampur Dinajpur,বিরামপুর|25.37994|88.96340|BD
+Parbatipur (Dinajpur),Parbatipur Upazila,Parbatipur Dinajpur,পার্বতীপুর|25.61977|88.92297|BD
+Bochaganj (Dinajpur),Bochaganj Upazila,Bochaganj Dinajpur,বোচাগঞ্জ|25.78621|88.45332|BD
+Kaharole (Dinajpur),Kaharole Upazila,Kaharole Dinajpur,কাহারোল|25.80246|88.59850|BD
+Fulbari (Dinajpur),Fulbari Upazila,Fulbari Dinajpur,ফুলবাড়ী|25.47138|88.90074|BD
+Dinajpur Sadar (Dinajpur),Dinajpur Sadar Upazila,Dinajpur Sadar Dinajpur,দিনাজপুর সদর|25.60821|88.67572|BD
+Hakimpur (Dinajpur),Hakimpur Upazila,Hakimpur Dinajpur,হাকিমপুর|25.29277|89.06120|BD
+Khansama (Dinajpur),Khansama Upazila,Khansama Dinajpur,খানসামা|25.87170|88.76460|BD
+Birol (Dinajpur),Birol Upazila,Birol Dinajpur,বিরল|25.64689|88.54723|BD
+Chirirbandar (Dinajpur),Chirirbandar Upazila,Chirirbandar Dinajpur,চিরিরবন্দর|25.66673|88.78326|BD
+Lalmonirhat Sadar (Lalmonirhat),Lalmonirhat Sadar Upazila,Lalmonirhat Sadar Lalmonirhat,লালমনিরহাট সদর|25.87870|89.45336|BD
+Kaliganj (Lalmonirhat),Kaliganj Upazila,Kaliganj Lalmonirhat,কালীগঞ্জ|25.98561|89.24171|BD
+Hatibandha (Lalmonirhat),Hatibandha Upazila,Hatibandha Lalmonirhat,হাতীবান্ধা|26.12027|89.14363|BD
+Patgram (Lalmonirhat),Patgram Upazila,Patgram Lalmonirhat,পাটগ্রাম|26.34342|89.01952|BD
+Aditmari (Lalmonirhat),Aditmari Upazila,Aditmari Lalmonirhat,আদিতমারী|25.94296|89.36819|BD
+Saidpur (Nilphamari),Saidpur Upazila,Saidpur Nilphamari,সৈয়দপুর|25.80367|88.92051|BD
+Domar (Nilphamari),Domar Upazila,Domar Nilphamari,ডোমার|26.15959|88.82543|BD
+Dimla (Nilphamari),Dimla Upazila,Dimla Nilphamari,ডিমলা|26.17311|88.97386|BD
+Jaldhaka (Nilphamari),Jaldhaka Upazila,Jaldhaka Nilphamari,জলঢাকা|26.03119|88.99362|BD
+Kishoreganj (Nilphamari),Kishoreganj Upazila,Kishoreganj Nilphamari,কিশোরগঞ্জ|25.89800|89.03314|BD
+Nilphamari Sadar (Nilphamari),Nilphamari Sadar Upazila,Nilphamari Sadar Nilphamari,নীলফামারী সদর|25.94205|88.85474|BD
+Sadullapur (Gaibandha),Sadullapur Upazila,Sadullapur Gaibandha,সাদুল্লাপুর|25.39485|89.42569|BD
+Gaibandha Sadar (Gaibandha),Gaibandha Sadar Upazila,Gaibandha Sadar Gaibandha,গাইবান্ধা সদর|25.35002|89.56561|BD
+Palashbari (Gaibandha),Palashbari Upazila,Palashbari Gaibandha,পলাশবাড়ী|25.26506|89.39175|BD
+Saghata (Gaibandha),Saghata Upazila,Saghata Gaibandha,সাঘাটা|25.12519|89.56345|BD
+Gobindaganj (Gaibandha),Gobindaganj Upazila,Gobindaganj Gaibandha,গোবিন্দগঞ্জ|25.15773|89.36973|BD
+Sundarganj (Gaibandha),Sundarganj Upazila,Sundarganj Gaibandha,সুন্দরগঞ্জ|25.51016|89.56183|BD
+Fulchhari (Gaibandha),Fulchhari Upazila,Fulchhari Gaibandha,ফুলছড়ি|25.25379|89.65326|BD
+Thakurgaon Sadar (Thakurgaon),Thakurgaon Sadar Upazila,Thakurgaon Sadar Thakurgaon,ঠাকুরগাঁও সদর|26.07173|88.46375|BD
+Pirganj (Thakurgaon),Pirganj Upazila,Pirganj Thakurgaon,পীরগঞ্জ|25.84245|88.36790|BD
+Ranishankail (Thakurgaon),Ranishankail Upazila,Ranishankail Thakurgaon,রাণীশংকৈল|25.94077|88.24587|BD
+Haripur (Thakurgaon),Haripur Upazila,Haripur Thakurgaon,হরিপুর|25.87882|88.15452|BD
+Baliadangi (Thakurgaon),Baliadangi Upazila,Baliadangi Thakurgaon,বালিয়াডাঙ্গী|26.10820|88.26348|BD
+Rangpur Sadar (Rangpur),Rangpur Sadar Upazila,Rangpur Sadar Rangpur,রংপুর সদর|25.75122|89.15061|BD
+Gangachara (Rangpur),Gangachara Upazila,Gangachara Rangpur,গংগাচড়া|25.88015|89.20096|BD
+Taraganj (Rangpur),Taraganj Upazila,Taraganj Rangpur,তারাগঞ্জ|25.78337|89.03331|BD
+Badarganj (Rangpur),Badarganj Upazila,Badarganj Rangpur,বদরগঞ্জ|25.66777|89.05492|BD
+Mithapukur (Rangpur),Mithapukur Upazila,Mithapukur Rangpur,মিঠাপুকুর|25.57212|89.26092|BD
+Pirganj (Rangpur),Pirganj Upazila,Pirganj Rangpur,পীরগঞ্জ|25.42580|89.27470|BD
+Kaunia (Rangpur),Kaunia Upazila,Kaunia Rangpur,কাউনিয়া|25.76638|89.39372|BD
+Pirgachha (Rangpur),Pirgachha Upazila,Pirgachha Rangpur,পীরগাছা|25.66502|89.42227|BD
+Kurigram Sadar (Kurigram),Kurigram Sadar Upazila,Kurigram Sadar Kurigram,কুড়িগ্রাম সদর|25.82726|89.69146|BD
+Nageshwari (Kurigram),Nageshwari Upazila,Nageshwari Kurigram,নাগেশ্বরী|25.95992|89.73954|BD
+Bhurungamari (Kurigram),Bhurungamari Upazila,Bhurungamari Kurigram,ভুরুঙ্গামারী|26.11553|89.69341|BD
+Phulbari (Kurigram),Phulbari Upazila,Phulbari Kurigram,ফুলবাড়ী|25.94769|89.57172|BD
+Rajarhat (Kurigram),Rajarhat Upazila,Rajarhat Kurigram,রাজারহাট|25.78741|89.54160|BD
+Ulipur (Kurigram),Ulipur Upazila,Ulipur Kurigram,উলিপুর|25.68971|89.66873|BD
+Chilmari (Kurigram),Chilmari Upazila,Chilmari Kurigram,চিলমারী|25.56394|89.71821|BD
+Roumari (Kurigram),Roumari Upazila,Roumari Kurigram,রৌমারী|25.59307|89.82808|BD
+Rajibpur (Kurigram),Rajibpur Upazila,Rajibpur Kurigram,চর রাজিবপুর|25.44429|89.76421|BD
+Sherpur Sadar (Sherpur),Sherpur Sadar Upazila,Sherpur Sadar Sherpur,শেরপুর সদর|24.99084|90.02164|BD
+Nalitabari (Sherpur),Nalitabari Upazila,Nalitabari Sherpur,নালিতাবাড়ী|25.11730|90.18440|BD
+Sreebardi (Sherpur),Sreebardi Upazila,Sreebardi Sherpur,শ্রীবরদী|25.16485|89.95713|BD
+Nakla (Sherpur),Nakla Upazila,Nakla Sherpur,নকলা|24.95798|90.18479|BD
+Jhenaigati (Sherpur),Jhenaigati Upazila,Jhenaigati Sherpur,ঝিনাইগাতী|25.18241|90.05414|BD
+Fulbaria (Mymensingh),Fulbaria Upazila,Fulbaria Mymensingh,ফুলবাড়ীয়া|24.58685|90.25616|BD
+Trishal (Mymensingh),Trishal Upazila,Trishal Mymensingh,ত্রিশাল|24.56370|90.41044|BD
+Bhaluka (Mymensingh),Bhaluka Upazila,Bhaluka Mymensingh,ভালুকা|24.38162|90.35390|BD
+Muktagachha (Mymensingh),Muktagachha Upazila,Muktagachha Mymensingh,মুক্তাগাছা|24.74427|90.20554|BD
+Mymensingh Sadar (Mymensingh),Mymensingh Sadar Upazila,Mymensingh Sadar Mymensingh,ময়মনসিংহ সদর|24.84614|90.26415|BD
+Dhobaura (Mymensingh),Dhobaura Upazila,Dhobaura Mymensingh,ধোবাউড়া|25.10122|90.52558|BD
+Fulpur (Mymensingh),Fulpur Upazila,Fulpur Mymensingh,ফুলপুর|24.95294|90.35294|BD
+Haluaghat (Mymensingh),Haluaghat Upazila,Haluaghat Mymensingh,হালুয়াঘাট|25.08414|90.35208|BD
+Gouripur (Mymensingh),Gouripur Upazila,Gouripur Mymensingh,গৌরীপুর|24.75654|90.58615|BD
+Gafargaon (Mymensingh),Gafargaon Upazila,Gafargaon Mymensingh,গফরগাঁও|24.39366|90.54993|BD
+Ishwarganj (Mymensingh),Ishwarganj Upazila,Ishwarganj Mymensingh,ঈশ্বরগঞ্জ|24.64475|90.59951|BD
+Nandail (Mymensingh),Nandail Upazila,Nandail Mymensingh,নান্দাইল|24.54947|90.67678|BD
+Tarakanda (Mymensingh),Tarakanda Upazila,Tarakanda Mymensingh,তারাকান্দা|24.86413|90.46340|BD
+Jamalpur Sadar (Jamalpur),Jamalpur Sadar Upazila,Jamalpur Sadar Jamalpur,জামালপুর সদর|24.84276|90.01524|BD
+Melandaha (Jamalpur),Melandaha Upazila,Melandaha Jamalpur,মেলান্দহ|24.95599|89.82799|BD
+Islampur (Jamalpur),Islampur Upazila,Islampur Jamalpur,ইসলামপুর|25.07564|89.76306|BD
+Dewanganj (Jamalpur),Dewanganj Upazila,Dewanganj Jamalpur,দেওয়ানগঞ্জ|25.26797|89.76631|BD
+Sarishabari (Jamalpur),Sarishabari Upazila,Sarishabari Jamalpur,সরিষাবাড়ী|24.72155|89.83061|BD
+Madarganj (Jamalpur),Madarganj Upazila,Madarganj Jamalpur,মাদারগঞ্জ|24.88511|89.74179|BD
+Bakshiganj (Jamalpur),Bakshiganj Upazila,Bakshiganj Jamalpur,বকশীগঞ্জ|25.21443|89.85217|BD
+Barhatta (Netrakona),Barhatta Upazila,Barhatta Netrakona,বারহাট্টা|24.92234|90.88506|BD
+Durgapur (Netrakona),Durgapur Upazila,Durgapur Netrakona,দুর্গাপুর|25.08907|90.68334|BD
+Kendua (Netrakona),Kendua Upazila,Kendua Netrakona,কেন্দুয়া|24.67804|90.80217|BD
+Atpara (Netrakona),Atpara Upazila,Atpara Netrakona,আটপাড়া|24.79396|90.87707|BD
+Madan (Netrakona),Madan Upazila,Madan Netrakona,মদন|24.67829|90.96699|BD
+Khaliajuri (Netrakona),Khaliajuri Upazila,Khaliajuri Netrakona,খালিয়াজুরী|24.70498|91.12182|BD
+Kalmakanda (Netrakona),Kalmakanda Upazila,Kalmakanda Netrakona,কলমাকান্দা|25.07759|90.85761|BD
+Mohanganj (Netrakona),Mohanganj Upazila,Mohanganj Netrakona,মোহনগঞ্জ|24.82791|91.02336|BD
+Purbadhala (Netrakona),Purbadhala Upazila,Purbadhala Netrakona,পূর্বধলা|24.93402|90.60294|BD
+Netrakona Sadar (Netrakona),Netrakona Sadar Upazila,Netrakona Sadar Netrakona,নেত্রকোণা সদর|24.88719|90.73811|BD
+Eidgaon (Cox's Bazar),Eidgaon Upazila,Eidgaon Cox's Bazar,ঈদগাঁও|21.55582|92.05916|BD
+Madhyanagar (Sunamganj),Madhyanagar Upazila,Madhyanagar Sunamganj,মধ্যনগর|25.09020|91.01327|BD
+Dasar (Madaripur),Dasar Upazila,Dasar Madaripur,ডাসার|23.09204|90.16068|BD
+Shayestaganj (Habiganj),Shayestaganj Upazila,Shayestaganj Habiganj,শায়েস্তাগঞ্জ|24.27498|91.40682|BD
