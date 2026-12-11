@@ -5,7 +5,9 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.github.meypod.al_azan.core.domain.model.adhan.Prayer
 import com.github.meypod.al_azan.core.domain.model.adhan.timesOrNull
+import com.github.meypod.al_azan.core.domain.model.calculation.BangladeshProfile
 import com.github.meypod.al_azan.core.domain.model.calculation.CalculationSettings
+import com.github.meypod.al_azan.core.domain.model.calculation.toCoordinates
 import com.github.meypod.al_azan.core.domain.model.settings.Settings
 import com.github.meypod.al_azan.core.domain.repository.CalculationSettingsRepository
 import com.github.meypod.al_azan.core.domain.repository.FavoriteLocationsRepository
@@ -132,7 +134,26 @@ class MonthlyViewViewModel @Inject constructor(
                             formatInstant(it.forPrayer(prayer), locale, "gregorian", timePattern, settings.numberingSystem)
                         } ?: MISSING_TIME
 
+                    val sahriText = if (times != null && location != null) {
+                        runCatching {
+                            formatInstant(
+                                BangladeshProfile.sahriEnd(location.locationDetail.toCoordinates(), times.forDate),
+                                locale,
+                                "gregorian",
+                                timePattern,
+                                settings.numberingSystem,
+                            )
+                        }.getOrNull()
+                    } else {
+                        null
+                    } ?: MISSING_TIME
+                    val iftarText = times?.let {
+                        formatInstant(it.maghrib, locale, "gregorian", timePattern, settings.numberingSystem)
+                    } ?: MISSING_TIME
+
                     MonthlyDayRow(
+                        sahri = sahriText,
+                        iftar = iftarText,
                         day = formatInstant(calendarDay, locale, calendar, DateFormat.DAY, settings.numberingSystem),
                         fajr = timeOf(Prayer.Fajr),
                         dhuhr = timeOf(Prayer.Dhuhr),
@@ -151,6 +172,8 @@ class MonthlyViewViewModel @Inject constructor(
                     themeColor = settings.themeColor,
                     settings = settings,
                     hijriDateAdjustment = calcSettings.calculationAdjustments.hijriDate,
+                    monthTitle = formatInstant(anchorInCalendar, locale, calendar, DateFormat.YEAR_MONTH, settings.numberingSystem),
+                    locationName = location?.locationDetail?.toDisplayString() ?: "",
                 )
             }.collect { state -> _uiState.value = state }
         }

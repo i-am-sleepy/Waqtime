@@ -22,6 +22,8 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExtendedFloatingActionButton
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.FabPosition
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -30,11 +32,14 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.painterResource
@@ -64,6 +69,7 @@ import com.github.meypod.al_azan.core.presentation.components.calendar.CalendarP
 import com.github.meypod.al_azan.core.presentation.components.calendar.rememberUserPickerCalendars
 import com.github.meypod.al_azan.core.presentation.navigation.NavigationController
 import com.github.meypod.al_azan.core.presentation.util.drawHorizontalScrollbar
+import com.github.meypod.al_azan.core.presentation.util.shareText
 import com.github.meypod.al_azan.core.presentation.util.drawVerticalScrollbar
 import com.github.meypod.al_azan.core.presentation.util.dropShadow2
 import kotlinx.datetime.LocalDate
@@ -77,12 +83,36 @@ private val COLUMN_TEXT_CUSHION = 6.dp
 // End inset on every row so the last column clears the vertical scrollbar.
 private val ROW_END_INSET = 4.dp
 
+/** One table column: its header text and how to read it from a day's row. */
+private class MonthlyColumn(val label: Int, val value: (MonthlyDayRow) -> String)
+
+private val PRAYER_COLUMNS = listOf(
+    MonthlyColumn(R.string.date_column) { it.day },
+    MonthlyColumn(R.string.fajr) { it.fajr },
+    MonthlyColumn(R.string.dhuhr) { it.dhuhr },
+    MonthlyColumn(R.string.asr) { it.asr },
+    MonthlyColumn(R.string.maghrib) { it.maghrib },
+    MonthlyColumn(R.string.isha) { it.isha },
+)
+
+private val SAHRI_IFTAR_COLUMNS = listOf(
+    MonthlyColumn(R.string.date_column) { it.day },
+    MonthlyColumn(R.string.sahri_ends) { it.sahri },
+    MonthlyColumn(R.string.iftar) { it.iftar },
+)
+
 @Composable
 fun MonthlyViewScreen(
     uiState: MonthlyViewUiState,
     onAction: (MonthlyViewUiAction) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val showSahriIftar = rememberSaveable { mutableStateOf(MonthlyViewLaunchHint.consumeSahriIftar()) }
+    val columns = if (showSahriIftar.value) SAHRI_IFTAR_COLUMNS else PRAYER_COLUMNS
+    val context = LocalContext.current
+    val chooserTitle = stringResource(R.string.wq_share_chooser)
+    val appName = stringResource(R.string.app_name)
+    val headers = columns.map { stringResource(it.label) }
     ScreenScaffold(
         title = stringResource(R.string.monthly_view_title),
         onBackClick = { NavigationController.navigateBack() },
@@ -174,6 +204,41 @@ fun MonthlyViewScreen(
                     precision = CalendarPickerPrecision.Month,
                 )
             }
+            FlowRow(
+                Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
+                verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
+            ) {
+                FilterChip(
+                    selected = !showSahriIftar.value,
+                    onClick = { showSahriIftar.value = false },
+                    label = { Text(stringResource(R.string.wq_tab_prayer_times)) },
+                )
+                FilterChip(
+                    selected = showSahriIftar.value,
+                    onClick = { showSahriIftar.value = true },
+                    label = { Text(stringResource(R.string.wq_tab_sahri_iftar)) },
+                )
+                TextButton(
+                    onClick = {
+                        val text = buildString {
+                            appendLine("$appName \u00b7 ${uiState.locationName}")
+                            appendLine(uiState.monthTitle)
+                            appendLine()
+                            uiState.rows.forEach { row ->
+                                append(row.day)
+                                append(": ")
+                                appendLine(
+                                    columns.drop(1).mapIndexed { i, c -> "${headers[i + 1]} ${c.value(row)}" }.joinToString(" | "),
+                                )
+                            }
+                        }
+                        shareText(context, text, chooserTitle)
+                    },
+                ) {
+                    Text(stringResource(R.string.wq_share))
+                }
+            }
         }
 
         Surface(modifier = Modifier.fillMaxSize()) {
@@ -183,6 +248,7 @@ fun MonthlyViewScreen(
             ) {
                 MonthlyTable(
                     rows = uiState.rows,
+                    columns = columns,
                     themeColor = uiState.themeColor,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -196,12 +262,13 @@ fun MonthlyViewScreen(
 @Composable
 private fun MonthlyTable(
     rows: List<MonthlyDayRow>,
+    columns: List<MonthlyColumn>,
     themeColor: ThemeColor,
     modifier: Modifier = Modifier,
 ) {
     val hScroll = rememberScrollState()
     val vScroll = rememberScrollState()
-    val cellWidth = rememberColumnFloor(rows)
+    val cellWidth = rememberColumnFloor(rows, columns)
     // Bottom-anchored horizontal scrollbar spans the whole table viewport.
     BoxWithConstraints(modifier.drawHorizontalScrollbar(hScroll)) {
         // Stretch the row content to the card width so SpaceBetween distributes the
@@ -210,7 +277,7 @@ private fun MonthlyTable(
         val rowWidth = maxWidth
         Column(Modifier.fillMaxSize()) {
             // Header sits outside the vertical scroll so it stays pinned over the rows.
-            HeaderRow(cellWidth, rowWidth, ROW_END_INSET, hScroll)
+            HeaderRow(columns, cellWidth, rowWidth, ROW_END_INSET, hScroll)
             HorizontalDivider()
             Column(
                 Modifier
@@ -220,7 +287,7 @@ private fun MonthlyTable(
                     .verticalScroll(vScroll),
             ) {
                 rows.forEach { row ->
-                    DayRow(row, themeColor, cellWidth, rowWidth, ROW_END_INSET, hScroll)
+                    DayRow(row, columns, themeColor, cellWidth, rowWidth, ROW_END_INSET, hScroll)
                     // classic-light marks today with a filled background, so leave its
                     // divider default; other themes get an accent-colored divider.
                     if (row.isToday && themeColor != ThemeColor.ClassicLight) {
@@ -237,25 +304,18 @@ private fun MonthlyTable(
 // The widest cell text (header labels + every day's values) at the current font scale
 // and locale, so a column is never narrower than its content and text never clips.
 @Composable
-private fun rememberColumnFloor(rows: List<MonthlyDayRow>): Dp {
+private fun rememberColumnFloor(rows: List<MonthlyDayRow>, columns: List<MonthlyColumn>): Dp {
     val measurer = rememberTextMeasurer()
     val density = LocalDensity.current
     val headerStyle = MaterialTheme.typography.labelMedium
     val bodyStyle = MaterialTheme.typography.bodySmall
-    val headers = listOf(
-        R.string.date_column,
-        R.string.fajr,
-        R.string.dhuhr,
-        R.string.asr,
-        R.string.maghrib,
-        R.string.isha,
-    ).map { stringResource(it) }
-    return remember(rows, headers, headerStyle, bodyStyle, density) {
+    val headers = columns.map { stringResource(it.label) }
+    return remember(rows, columns, headers, headerStyle, bodyStyle, density) {
         var widestPx = 0
         headers.forEach { widestPx = maxOf(widestPx, measurer.measure(it, headerStyle).size.width) }
         rows.forEach { row ->
-            listOf(row.day, row.fajr, row.dhuhr, row.asr, row.maghrib, row.isha).forEach {
-                widestPx = maxOf(widestPx, measurer.measure(it, bodyStyle).size.width)
+            columns.forEach {
+                widestPx = maxOf(widestPx, measurer.measure(it.value(row), bodyStyle).size.width)
             }
         }
         with(density) { widestPx.toDp() } + COLUMN_TEXT_CUSHION
@@ -264,6 +324,7 @@ private fun rememberColumnFloor(rows: List<MonthlyDayRow>): Dp {
 
 @Composable
 private fun HeaderRow(
+    columns: List<MonthlyColumn>,
     cellWidth: Dp,
     rowWidth: Dp,
     endInset: Dp,
@@ -282,9 +343,9 @@ private fun HeaderRow(
             .semantics(mergeDescendants = true) { heading() },
         horizontalArrangement = Arrangement.SpaceBetween,
     ) {
-        listOf(R.string.date_column, R.string.fajr, R.string.dhuhr, R.string.asr, R.string.maghrib, R.string.isha).forEach {
+        columns.forEach {
             Text(
-                stringResource(it),
+                stringResource(it.label),
                 modifier = Modifier.width(cellWidth),
                 textAlign = TextAlign.Center,
                 maxLines = 1,
@@ -310,6 +371,7 @@ private fun todayAccentColor(themeColor: ThemeColor): Color =
 @Composable
 private fun DayRow(
     row: MonthlyDayRow,
+    columns: List<MonthlyColumn>,
     themeColor: ThemeColor,
     cellWidth: Dp,
     rowWidth: Dp,
@@ -319,14 +381,8 @@ private fun DayRow(
     val accent = todayAccentColor(themeColor)
     val classicLightToday = row.isToday && themeColor == ThemeColor.ClassicLight
     // One merged node per day: TalkBack reads each time with its prayer name, plus "Today".
-    val rowDescription = listOf(
-        stringResource(R.string.date_column) to row.day,
-        stringResource(R.string.fajr) to row.fajr,
-        stringResource(R.string.dhuhr) to row.dhuhr,
-        stringResource(R.string.asr) to row.asr,
-        stringResource(R.string.maghrib) to row.maghrib,
-        stringResource(R.string.isha) to row.isha,
-    ).joinToString(", ") { (name, value) -> "$name $value" }
+    val rowDescription = columns.map { stringResource(it.label) to it.value(row) }
+        .joinToString(", ") { (name, value) -> "$name $value" }
         .let { if (row.isToday) "${stringResource(R.string.today)}, $it" else it }
     Row(
         Modifier
@@ -347,9 +403,9 @@ private fun DayRow(
             .semantics(mergeDescendants = true) { contentDescription = rowDescription },
         horizontalArrangement = Arrangement.SpaceBetween,
     ) {
-        listOf(row.day, row.fajr, row.dhuhr, row.asr, row.maghrib, row.isha).forEach {
+        columns.forEach {
             Text(
-                it,
+                it.value(row),
                 modifier = Modifier.width(cellWidth),
                 textAlign = TextAlign.Center,
                 maxLines = 1,
@@ -368,7 +424,7 @@ private fun previewRows() = (1..31).map { MonthlyDayRow(it.toString(), "03:59", 
 @Composable
 private fun HeaderRowPreview() {
     AlAzanThemePreview {
-        HeaderRow(64.dp, 320.dp, ROW_END_INSET, rememberScrollState())
+        HeaderRow(PRAYER_COLUMNS, 64.dp, 320.dp, ROW_END_INSET, rememberScrollState())
     }
 }
 
@@ -380,6 +436,7 @@ private fun DayRowPreview() {
         Column {
             DayRow(
                 MonthlyDayRow("15", "03:59", "13:00", "16:30", "20:15", "21:45", isToday = true),
+                PRAYER_COLUMNS,
                 ThemeColor.Default,
                 64.dp,
                 320.dp,
@@ -388,6 +445,7 @@ private fun DayRowPreview() {
             )
             DayRow(
                 MonthlyDayRow("16", "04:00", "13:00", "16:30", "20:16", "21:46"),
+                PRAYER_COLUMNS,
                 ThemeColor.Default,
                 64.dp,
                 320.dp,

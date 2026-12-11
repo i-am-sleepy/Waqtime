@@ -11,6 +11,8 @@ data class CalculationSettings(
     val parameters: CalculationParameters? = null,
     val calculationAdjustments: CalculationAdjustments = CalculationAdjustments(),
     val midnightMethod: MidnightMethod = MidnightMethod.SunsetToFajr,
+    /** Set once the Bangladesh Hijri date default has been applied, so a later manual choice is never overwritten. */
+    val bangladeshHijriDefaultApplied: Boolean = false,
 )
 
 /**

@@ -23,23 +23,23 @@ import com.github.meypod.al_azan.core.domain.model.settings.NumberingSystem
 import com.github.meypod.al_azan.core.domain.util.formatInstant
 import kotlin.time.Instant
 
+fun periodNameRes(kind: PeriodKind): Int =
+    when (kind) {
+        PeriodKind.Tahajjud -> R.string.tahajjud
+        PeriodKind.Fajr -> R.string.fajr
+        PeriodKind.ForbiddenMorning, PeriodKind.ForbiddenNoon, PeriodKind.ForbiddenEvening -> R.string.wq_forbidden_time
+        PeriodKind.Ishraq -> R.string.wq_ishraq
+        PeriodKind.Chasht -> R.string.wq_chasht
+        PeriodKind.Zawal -> R.string.wq_zawal
+        PeriodKind.Dhuhr -> R.string.dhuhr
+        PeriodKind.Asr -> R.string.asr
+        PeriodKind.Maghrib -> R.string.maghrib
+        PeriodKind.Awwabin -> R.string.wq_awwabin
+        PeriodKind.Isha -> R.string.isha
+    }
+
 @Composable
-fun periodName(kind: PeriodKind): String =
-    stringResource(
-        when (kind) {
-            PeriodKind.Tahajjud -> R.string.tahajjud
-            PeriodKind.Fajr -> R.string.fajr
-            PeriodKind.ForbiddenMorning, PeriodKind.ForbiddenNoon, PeriodKind.ForbiddenEvening -> R.string.wq_forbidden_time
-            PeriodKind.Ishraq -> R.string.wq_ishraq
-            PeriodKind.Chasht -> R.string.wq_chasht
-            PeriodKind.Zawal -> R.string.wq_zawal
-            PeriodKind.Dhuhr -> R.string.dhuhr
-            PeriodKind.Asr -> R.string.asr
-            PeriodKind.Maghrib -> R.string.maghrib
-            PeriodKind.Awwabin -> R.string.wq_awwabin
-            PeriodKind.Isha -> R.string.isha
-        },
-    )
+fun periodName(kind: PeriodKind): String = stringResource(periodNameRes(kind))
 
 /** Formats an instant as a clock time; 12 hour times carry am/pm so ranges that cross noon read clearly. */
 fun clockText(

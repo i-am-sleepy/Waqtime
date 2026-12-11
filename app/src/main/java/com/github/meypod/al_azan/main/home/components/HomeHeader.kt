@@ -47,6 +47,7 @@ import com.github.meypod.al_azan.core.domain.model.calendar.CalendarSystem
 import com.github.meypod.al_azan.core.domain.model.favorite_location.StaticFavoriteLocation
 import com.github.meypod.al_azan.core.domain.usecase.GetNextShariaTimesUseCase
 import com.github.meypod.al_azan.core.domain.usecase.GetShariaTimesUseCase
+import com.github.meypod.al_azan.core.domain.util.BanglaCalendar
 import com.github.meypod.al_azan.core.domain.util.addDaysTimeZoneAware
 import com.github.meypod.al_azan.core.domain.util.formatInstant
 import com.github.meypod.al_azan.core.domain.util.toLocalDate
@@ -297,6 +298,15 @@ private fun HomeDateColumn(
                 )
             },
             color = contentColor,
+            style = MaterialTheme.typography.bodyMedium,
+            textAlign = TextAlign.Center,
+        )
+        // Bangladesh's Bangla calendar date of the viewed day, so it follows the day arrows and the date picker.
+        Text(
+            BanglaCalendar
+                .fromGregorian(java.time.LocalDate.parse(uiState.viewingInstant.toLocalDate().toString()))
+                .format(bangla = uiState.locale.startsWith("bn")),
+            color = contentColor.copy(alpha = 0.85f),
             style = MaterialTheme.typography.bodyMedium,
             textAlign = TextAlign.Center,
         )

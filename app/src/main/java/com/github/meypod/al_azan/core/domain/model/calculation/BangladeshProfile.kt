@@ -35,6 +35,12 @@ object BangladeshProfile {
      */
     const val MAGHRIB_ANGLE = 0.98
     const val MAGHRIB_MARGIN_MINUTES = 1
+    /**
+     * Bangladesh starts Hijri months by local moon sighting, which usually puts it one day behind the
+     * calculated Umm al-Qura calendar the app shows by default. Applied once for Bangladesh locations;
+     * the Hijri date adjustment setting can still be changed afterwards.
+     */
+    const val HIJRI_DAY_OFFSET = -1
     const val DHUHR_MARGIN_MINUTES = 4
     const val ISHA_MARGIN_MINUTES = 2
 

@@ -14,6 +14,8 @@ data class MonthlyDayRow(
     val maghrib: String,
     val isha: String,
     val isToday: Boolean = false,
+    val sahri: String = "",
+    val iftar: String = "",
 )
 
 enum class MonthlyCalendarMode {
@@ -41,4 +43,7 @@ data class MonthlyViewUiState(
     val themeColor: ThemeColor = ThemeColor.Default,
     val settings: Settings = Settings(selectedLocale = "en"),
     val hijriDateAdjustment: Int = 0,
+    /** The shown month as text, e.g. "Ramadan 1448 AH", and the place, used when sharing the table. */
+    val monthTitle: String = "",
+    val locationName: String = "",
 )

@@ -87,9 +87,9 @@ class HomeViewModel
     }
 
     /**
-     * First-run convenience: when no calculation method has been chosen yet and the selected location
-     * is in Bangladesh, use the Bangladesh (Islamic Foundation) profile. A method the user already
-     * chose is never replaced.
+     * First-run convenience for Bangladesh locations: when no calculation method has been chosen yet, use the
+     * Bangladesh (Islamic Foundation) profile (a method the user already chose is never replaced), and once,
+     * default the Hijri date to Bangladesh's moon-sighting date.
      */
     private fun applyBangladeshProfileForNewBangladeshUsers() {
         viewModelScope.launch {
@@ -98,11 +98,20 @@ class HomeViewModel
                 favoriteLocationsRepository.data,
             ) { calc, locations ->
                 val country = locations.firstOrNull { it.id == calc.locationId }?.locationDetail?.country
-                calc.parameters == null && country?.code?.uppercase() == "BD"
+                val inBangladesh = country?.code?.uppercase() == "BD"
+                inBangladesh && (calc.parameters == null || !calc.bangladeshHijriDefaultApplied)
             }.distinctUntilChanged().collect { shouldApply ->
                 if (shouldApply) {
-                    calculationSettingsRepository.update {
-                        if (it.parameters == null) it.copy(parameters = BangladeshProfile.parameters) else it
+                    calculationSettingsRepository.update { current ->
+                        var next = current
+                        if (next.parameters == null) next = next.copy(parameters = BangladeshProfile.parameters)
+                        if (!next.bangladeshHijriDefaultApplied) {
+                            next = next.copy(
+                                calculationAdjustments = next.calculationAdjustments.copy(hijriDate = BangladeshProfile.HIJRI_DAY_OFFSET),
+                                bangladeshHijriDefaultApplied = true,
+                            )
+                        }
+                        next
                     }
                 }
             }

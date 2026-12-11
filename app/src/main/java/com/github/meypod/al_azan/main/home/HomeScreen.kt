@@ -31,6 +31,7 @@ import androidx.compose.material3.ModalDrawerSheet
 import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.material3.NavigationDrawerItem
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -68,6 +69,7 @@ import com.github.meypod.al_azan.core.domain.usecase.GetNextShariaTimesUseCase
 import com.github.meypod.al_azan.core.domain.usecase.GetShariaTimesUseCase
 import com.github.meypod.al_azan.core.domain.util.addDaysTimeZoneAware
 import com.github.meypod.al_azan.core.domain.util.formatInstant
+import com.github.meypod.al_azan.core.domain.util.toLocalDate
 import com.github.meypod.al_azan.core.presentation.AlAzanTheme
 import com.github.meypod.al_azan.core.presentation.DarkOnTertiaryContainer
 import com.github.meypod.al_azan.core.presentation.DarkTertiaryContainer
@@ -80,10 +82,15 @@ import com.github.meypod.al_azan.core.util.device.DeviceUtils
 import com.github.meypod.al_azan.core.domain.model.calculation.DayPeriods
 import com.github.meypod.al_azan.main.home.components.ConfigHintCard
 import com.github.meypod.al_azan.main.home.components.HomeHeader
-import com.github.meypod.al_azan.main.home.components.BanglaDateLine
 import com.github.meypod.al_azan.main.home.components.CurrentNextPrayerCard
 import com.github.meypod.al_azan.main.home.components.PrayerPeriodsCard
 import com.github.meypod.al_azan.main.home.components.SahriIftarCard
+import com.github.meypod.al_azan.main.home.components.SunTimesRow
+import com.github.meypod.al_azan.main.home.components.periodNameRes
+import com.github.meypod.al_azan.main.home.components.clockText
+import com.github.meypod.al_azan.main.home.components.sahriEndFor
+import com.github.meypod.al_azan.main.monthly.MonthlyViewLaunchHint
+import com.github.meypod.al_azan.core.presentation.util.shareText
 import com.github.meypod.al_azan.main.home.components.rememberTickingNow
 import io.github.meypod.adhan_kotlin.CalculationMethod
 import io.github.meypod.adhan_kotlin.MidnightMethod
@@ -415,8 +422,14 @@ fun HomeScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
                     ) {
-                        uiState.shariaTimes?.forDate?.let { d ->
-                            BanglaDateLine(year = d.year, month = d.month, day = d.day, locale = uiState.locale)
+                        uiState.shariaTimes?.let { t ->
+                            SunTimesRow(
+                                sunrise = t.sunrise,
+                                sunset = t.sunset,
+                                locale = uiState.locale,
+                                numberingSystem = uiState.numberingSystem,
+                                is24Hours = uiState.is24Hour,
+                            )
                         }
                         CurrentNextPrayerCard(
                             periods = periods,
@@ -432,6 +445,10 @@ fun HomeScreen(
                             locale = uiState.locale,
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
+                            onClick = {
+                                MonthlyViewLaunchHint.sahriIftar = true
+                                onAction(HomeUiAction.OnMonthlyViewClick)
+                            },
                         )
                         PrayerPeriodsCard(
                             periods = periods,
@@ -440,6 +457,43 @@ fun HomeScreen(
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
                         )
+                        val context = LocalContext.current
+                        val chooserTitle = stringResource(R.string.wq_share_chooser)
+                        TextButton(
+                            modifier = Modifier.fillMaxWidth(),
+                            onClick = {
+                                val t = uiState.shariaTimes ?: return@TextButton
+                                val sahri = sahriEndFor(t, uiState.location)
+                                fun clock(i: kotlin.time.Instant) = clockText(i, uiState.locale, uiState.numberingSystem, uiState.is24Hour)
+                                val lines = mutableListOf<String>()
+                                lines += context.getString(R.string.app_name) + " \u00b7 " +
+                                    (uiState.location?.locationDetail?.toDisplayString() ?: "")
+                                lines += formatInstant(uiState.viewingInstant, uiState.locale, uiState.calendar, android.icu.text.DateFormat.WEEKDAY) +
+                                    ", " + formatInstant(uiState.viewingInstant, uiState.locale, uiState.calendar, numberingSystem = uiState.numberingSystem)
+                                lines += formatInstant(
+                                    addDaysTimeZoneAware(uiState.viewingInstant, uiState.hijriDateAdjustment),
+                                    uiState.arabicCalendarLocale,
+                                    uiState.arabicCalendar,
+                                    numberingSystem = uiState.numberingSystem,
+                                )
+                                lines += com.github.meypod.al_azan.core.domain.util.BanglaCalendar
+                                    .fromGregorian(java.time.LocalDate.parse(uiState.viewingInstant.toLocalDate().toString()))
+                                    .format(bangla = uiState.locale.startsWith("bn"))
+                                lines += ""
+                                if (sahri != null) {
+                                    lines += context.getString(R.string.sahri_ends) + ": " + clock(sahri)
+                                    lines += context.getString(R.string.iftar) + ": " + clock(t.maghrib)
+                                    lines += ""
+                                }
+                                periods.forEach { p ->
+                                    lines += context.getString(periodNameRes(p.kind)) + ": " +
+                                        com.github.meypod.al_azan.main.home.components.rangeText(p, uiState.locale, uiState.numberingSystem, uiState.is24Hour)
+                                }
+                                shareText(context, lines.joinToString("\n"), chooserTitle)
+                            },
+                        ) {
+                            Text(stringResource(R.string.wq_share_times))
+                        }
                         Spacer(Modifier.height(80.dp))
                     }
                 }

@@ -1,5 +1,6 @@
 package com.github.meypod.al_azan.main.home.components
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -23,6 +24,16 @@ import com.github.meypod.al_azan.core.domain.model.settings.NumberingSystem
 import com.github.meypod.al_azan.core.presentation.components.ACard
 import kotlin.time.Instant
 
+/** Sahri end for the day of [shariaTimes] at [location], or null when it can't be calculated. */
+fun sahriEndFor(shariaTimes: ShariaTimes?, location: FavoriteLocation?): Instant? =
+    if (shariaTimes == null || location == null) {
+        null
+    } else {
+        runCatching {
+            BangladeshProfile.sahriEnd(location.locationDetail.toCoordinates(), shariaTimes.forDate)
+        }.getOrNull()
+    }
+
 /**
  * Sahri end and Iftar for the viewed day, with a countdown to whichever comes next.
  * Iftar is the Maghrib time (so it follows the user's adjustments); Sahri end is
@@ -37,15 +48,10 @@ fun SahriIftarCard(
     numberingSystem: NumberingSystem,
     is24Hours: Boolean,
     modifier: Modifier = Modifier,
+    onClick: () -> Unit = {},
 ) {
     val sahri = remember(shariaTimes?.forDate, location?.locationDetail) {
-        if (shariaTimes == null || location == null) {
-            null
-        } else {
-            runCatching {
-                BangladeshProfile.sahriEnd(location.locationDetail.toCoordinates(), shariaTimes.forDate)
-            }.getOrNull()
-        }
+        sahriEndFor(shariaTimes, location)
     }
     if (shariaTimes != null && sahri != null) {
         val iftar = shariaTimes.maghrib
@@ -60,7 +66,7 @@ fun SahriIftarCard(
             val total = ms / 1000
             "%02d:%02d:%02d".format(total / 3600, (total % 3600) / 60, total % 60)
         }
-        ACard(modifier) { cardPadding ->
+        ACard(modifier.clickable(onClick = onClick)) { cardPadding ->
             Column(
                 Modifier
                     .fillMaxWidth()

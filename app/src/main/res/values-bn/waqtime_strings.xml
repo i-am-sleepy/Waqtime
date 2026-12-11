@@ -18,4 +18,11 @@
     <string name="wq_time_remaining">বাকি সময়: %1$s</string>
     <string name="wq_duration_h_m">%1$d ঘণ্টা %2$d মিনিট</string>
     <string name="wq_duration_m">%1$d মিনিট</string>
+    <string name="wq_sunrise">সূর্যোদয়</string>
+    <string name="wq_sunset">সূর্যাস্ত</string>
+    <string name="wq_share_times">আজকের সময়সূচি শেয়ার করুন</string>
+    <string name="wq_share">শেয়ার</string>
+    <string name="wq_share_chooser">নামাজের সময়সূচি শেয়ার করুন</string>
+    <string name="wq_tab_prayer_times">নামাজের সময়</string>
+    <string name="wq_tab_sahri_iftar">সাহরি ও ইফতার</string>
 </resources>
