@@ -80,9 +80,11 @@ import com.github.meypod.al_azan.core.util.device.DeviceUtils
 import com.github.meypod.al_azan.core.domain.model.calculation.DayPeriods
 import com.github.meypod.al_azan.main.home.components.ConfigHintCard
 import com.github.meypod.al_azan.main.home.components.HomeHeader
+import com.github.meypod.al_azan.main.home.components.BanglaDateLine
 import com.github.meypod.al_azan.main.home.components.CurrentNextPrayerCard
 import com.github.meypod.al_azan.main.home.components.PrayerPeriodsCard
 import com.github.meypod.al_azan.main.home.components.SahriIftarCard
+import com.github.meypod.al_azan.main.home.components.rememberTickingNow
 import io.github.meypod.adhan_kotlin.CalculationMethod
 import io.github.meypod.adhan_kotlin.MidnightMethod
 import io.github.meypod.adhan_kotlin.data.DateComponents
@@ -388,6 +390,7 @@ fun HomeScreen(
                             unresolvableTimes = uiState.prayerTimesUnresolvable,
                         )
                     }
+                    val now = rememberTickingNow().value
                     val periods = remember(
                         uiState.shariaTimes,
                         uiState.shariaTimesYesterday,
@@ -412,9 +415,12 @@ fun HomeScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
                     ) {
+                        uiState.shariaTimes?.forDate?.let { d ->
+                            BanglaDateLine(year = d.year, month = d.month, day = d.day, locale = uiState.locale)
+                        }
                         CurrentNextPrayerCard(
                             periods = periods,
-                            now = uiState.currentInstant,
+                            now = now,
                             locale = uiState.locale,
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
@@ -422,14 +428,14 @@ fun HomeScreen(
                         SahriIftarCard(
                             shariaTimes = uiState.shariaTimes,
                             location = uiState.location,
-                            now = uiState.currentInstant,
+                            now = now,
                             locale = uiState.locale,
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
                         )
                         PrayerPeriodsCard(
                             periods = periods,
-                            now = uiState.currentInstant,
+                            now = now,
                             locale = uiState.locale,
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
