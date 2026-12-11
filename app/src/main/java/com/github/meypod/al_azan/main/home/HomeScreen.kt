@@ -86,7 +86,6 @@ import com.github.meypod.al_azan.main.home.components.HomeHeader
 import com.github.meypod.al_azan.main.home.components.CurrentNextPrayerCard
 import com.github.meypod.al_azan.main.home.components.PrayerPeriodsCard
 import com.github.meypod.al_azan.main.home.components.SahriIftarCard
-import com.github.meypod.al_azan.main.home.components.SunTimesRow
 import com.github.meypod.al_azan.main.home.components.periodNameRes
 import com.github.meypod.al_azan.main.home.components.clockText
 import com.github.meypod.al_azan.main.home.components.sahriEndFor
@@ -423,15 +422,6 @@ fun HomeScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
                     ) {
-                        uiState.shariaTimes?.let { t ->
-                            SunTimesRow(
-                                sunrise = t.sunrise,
-                                sunset = t.sunset,
-                                locale = uiState.locale,
-                                numberingSystem = uiState.numberingSystem,
-                                is24Hours = uiState.is24Hour,
-                            )
-                        }
                         CurrentNextPrayerCard(
                             periods = periods,
                             now = now,

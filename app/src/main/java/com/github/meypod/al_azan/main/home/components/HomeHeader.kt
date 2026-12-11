@@ -310,6 +310,19 @@ private fun HomeDateColumn(
             style = MaterialTheme.typography.bodyMedium,
             textAlign = TextAlign.Center,
         )
+        // Sunrise and sunset of the viewed day, kept in the date card for the same reason.
+        uiState.shariaTimes?.let { t ->
+            Text(
+                stringResource(R.string.wq_sunrise) + " " +
+                    clockText(t.sunrise, uiState.locale, uiState.numberingSystem, uiState.is24Hour) +
+                    "  \u00b7  " +
+                    stringResource(R.string.wq_sunset) + " " +
+                    clockText(t.sunset, uiState.locale, uiState.numberingSystem, uiState.is24Hour),
+                color = contentColor.copy(alpha = 0.85f),
+                style = MaterialTheme.typography.bodyMedium,
+                textAlign = TextAlign.Center,
+            )
+        }
     }
     if (picking) {
         CalendarDatePickerDialog(
