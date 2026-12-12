@@ -9,7 +9,7 @@ compass and a Hijri calendar.
 ## Download
 
 Latest test APK: see the [Releases page](../../releases/latest).
-Builds are signed with a public test key, so they are for personal side-loading only.
+Builds are signed with the Waqtime release key (kept as an encrypted GitHub secret), so newer builds update older ones in place. Builds up to number 20 used a public test key and must be uninstalled first.
 
 ## Credits and licence
 
