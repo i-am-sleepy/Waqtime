@@ -49,6 +49,7 @@ fun SahriIftarCard(
     is24Hours: Boolean,
     modifier: Modifier = Modifier,
     onClick: () -> Unit = {},
+    showCountdown: Boolean = true,
 ) {
     val sahri = remember(shariaTimes?.forDate, location?.locationDetail) {
         sahriEndFor(shariaTimes, location)
@@ -58,6 +59,7 @@ fun SahriIftarCard(
         val sahriText = clockText(sahri, locale, numberingSystem, is24Hours)
         val iftarText = clockText(iftar, locale, numberingSystem, is24Hours)
         val remainingMillis = when {
+            !showCountdown -> null
             now < sahri -> (sahri - now).inWholeMilliseconds
             now < iftar -> (iftar - now).inWholeMilliseconds
             else -> null

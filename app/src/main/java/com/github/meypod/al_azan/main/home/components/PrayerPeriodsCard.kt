@@ -71,7 +71,7 @@ fun PrayerPeriodsCard(
 ) {
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         periods.forEach { period ->
-            val ongoing = period.isOngoing(now) && period.kind.isOnTimeline
+            val ongoing = period.isOngoing(now)
             val color = if (period.kind.isForbidden) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
             Surface(
                 shape = RoundedCornerShape(16.dp),

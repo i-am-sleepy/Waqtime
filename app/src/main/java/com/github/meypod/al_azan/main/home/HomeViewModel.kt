@@ -79,6 +79,7 @@ class HomeViewModel
 
     init {
         applyBangladeshProfileForNewBangladeshUsers()
+        followTodayAcrossMidnight()
         collectTimeTick()
         collectSystemChange()
         collectCurrentInstant()
@@ -91,6 +92,27 @@ class HomeViewModel
      * Bangladesh (Islamic Foundation) profile (a method the user already chose is never replaced), and once,
      * default the Hijri date to Bangladesh's moon-sighting date.
      */
+    /**
+     * The viewed day only moves when the user taps the arrows, so a screen left open overnight kept showing the
+     * previous day's schedule once the date changed. When the date rolls over while the viewed day is the day that
+     * just ended (i.e. the user was looking at "today"), move the view on to the new day.
+     */
+    private fun followTodayAcrossMidnight() {
+        viewModelScope.launch {
+            var previousDate = uiState.value.currentInstant.toLocalDate()
+            uiState.map { it.currentInstant }.distinctUntilChanged().collect { now ->
+                val today = now.toLocalDate()
+                if (today != previousDate) {
+                    val endedDay = previousDate
+                    _uiState.update { state ->
+                        if (state.viewingInstant.toLocalDate() == endedDay) state.copy(viewingInstant = now) else state
+                    }
+                    previousDate = today
+                }
+            }
+        }
+    }
+
     private fun applyBangladeshProfileForNewBangladeshUsers() {
         viewModelScope.launch {
             combine(

@@ -81,6 +81,8 @@ import com.github.meypod.al_azan.core.presentation.util.dropShadow2
 import com.github.meypod.al_azan.core.presentation.util.swipeNavigate
 import com.github.meypod.al_azan.core.util.device.DeviceUtils
 import com.github.meypod.al_azan.core.domain.model.calculation.DayPeriods
+import com.github.meypod.al_azan.core.domain.model.calculation.PeriodKind
+import com.github.meypod.al_azan.core.domain.model.calculation.Period
 import com.github.meypod.al_azan.main.home.components.ConfigHintCard
 import com.github.meypod.al_azan.main.home.components.HomeHeader
 import com.github.meypod.al_azan.main.home.components.CurrentNextPrayerCard
@@ -422,7 +424,11 @@ fun HomeScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.element_padding)),
                     ) {
-                        CurrentNextPrayerCard(
+                        val viewingToday = uiState.viewingInstant.toLocalDate() == now.toLocalDate()
+                        if (viewingToday) CurrentNextPrayerCard(
+                            previousIsha = uiState.shariaTimes?.let { t ->
+                                uiState.shariaTimesYesterday?.let { y -> Period(PeriodKind.Isha, y.isha, t.fajr) }
+                            },
                             periods = periods,
                             now = now,
                             locale = uiState.locale,
@@ -436,6 +442,7 @@ fun HomeScreen(
                             locale = uiState.locale,
                             numberingSystem = uiState.numberingSystem,
                             is24Hours = uiState.is24Hour,
+                            showCountdown = viewingToday,
                             onClick = {
                                 MonthlyViewLaunchHint.sahriIftar = true
                                 onAction(HomeUiAction.OnMonthlyViewClick)

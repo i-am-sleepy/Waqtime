@@ -59,4 +59,17 @@ class DayPeriodsTest {
         assertNull(DayPeriods.current(periods, at(11, 56)))
         assertNotNull(DayPeriods.current(periods, at(11, 57)))
     }
+
+    @Test
+    fun `isha stays the current prayer through the night, including after midnight`() {
+        val lastNightsIsha = Period(PeriodKind.Isha, at(18, 35, dayOffset = -1), at(5, 17))
+        // After midnight, before today's list has anything running: last night's Isha.
+        assertEquals(PeriodKind.Isha, DayPeriods.current(periods, at(0, 30), lastNightsIsha)?.kind)
+        // Without it there would be no current period at that hour.
+        assertNull(DayPeriods.current(periods, at(0, 30)))
+        // Tahajjud overlaps the night but does not replace Isha as the current prayer.
+        assertEquals(PeriodKind.Isha, DayPeriods.current(periods, at(2, 0), lastNightsIsha)?.kind)
+        // From Fajr on, today's list takes over.
+        assertEquals(PeriodKind.Fajr, DayPeriods.current(periods, at(5, 30), lastNightsIsha)?.kind)
+    }
 }

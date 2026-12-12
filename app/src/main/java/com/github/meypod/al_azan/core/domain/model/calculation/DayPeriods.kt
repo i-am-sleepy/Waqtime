@@ -24,8 +24,11 @@ enum class PeriodKind {
     /** One of the five obligatory prayers. */
     val isMainPrayer: Boolean get() = this == Fajr || this == Dhuhr || this == Asr || this == Maghrib || this == Isha
 
-    /** Periods that sit on the main timeline, as opposed to ones that overlap another (evening forbidden, Awwabin) or are a single moment (Zawal). */
-    val isOnTimeline: Boolean get() = this != Zawal && this != ForbiddenEvening && this != Awwabin
+    /**
+     * Periods that sit on the main timeline, as opposed to ones that overlap another (Tahajjud and Isha share the night,
+     * evening forbidden sits inside Asr, Awwabin inside Maghrib) or are a single moment (Zawal).
+     */
+    val isOnTimeline: Boolean get() = this != Zawal && this != ForbiddenEvening && this != Awwabin && this != Tahajjud
 }
 
 /** A named stretch of the day, [start] inclusive to [end] exclusive. [Zawal] is a single moment (start == end). */
@@ -98,9 +101,13 @@ object DayPeriods {
         }
     }
 
-    /** The timeline period that contains [now], if any. */
-    fun current(periods: List<Period>, now: Instant): Period? =
+    /**
+     * The timeline period that contains [now], if any. [previousIsha] is last night's Isha (it ends at today's Fajr),
+     * which is still the current prayer in the hours after midnight, before today's own list begins.
+     */
+    fun current(periods: List<Period>, now: Instant, previousIsha: Period? = null): Period? =
         periods.firstOrNull { it.kind.isOnTimeline && it.isOngoing(now) }
+            ?: previousIsha?.takeIf { it.isOngoing(now) }
 
     /** The next obligatory prayer that starts after [now]. */
     fun nextMainPrayer(periods: List<Period>, now: Instant): Period? =

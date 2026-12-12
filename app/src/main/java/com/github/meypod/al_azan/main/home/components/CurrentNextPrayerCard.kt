@@ -31,8 +31,9 @@ fun CurrentNextPrayerCard(
     numberingSystem: NumberingSystem,
     is24Hours: Boolean,
     modifier: Modifier = Modifier,
+    previousIsha: Period? = null,
 ) {
-    val current = DayPeriods.current(periods, now)
+    val current = DayPeriods.current(periods, now, previousIsha)
     val next = DayPeriods.nextMainPrayer(periods, now)
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         if (current != null) {
