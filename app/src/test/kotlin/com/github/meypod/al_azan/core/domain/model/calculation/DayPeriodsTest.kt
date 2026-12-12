@@ -72,4 +72,17 @@ class DayPeriodsTest {
         // From Fajr on, today's list takes over.
         assertEquals(PeriodKind.Fajr, DayPeriods.current(periods, at(5, 30), lastNightsIsha)?.kind)
     }
+
+    @Test
+    fun `a running forbidden window is reported so it can override the current prayer`() {
+        assertEquals(PeriodKind.ForbiddenMorning, DayPeriods.ongoingForbidden(periods, at(6, 45))?.kind)
+        assertEquals(PeriodKind.ForbiddenNoon, DayPeriods.ongoingForbidden(periods, at(11, 52))?.kind)
+        assertEquals(PeriodKind.ForbiddenEvening, DayPeriods.ongoingForbidden(periods, at(17, 0))?.kind)
+        assertNull(DayPeriods.ongoingForbidden(periods, at(14, 8)))
+        // The window is over once Maghrib starts.
+        assertNull(DayPeriods.ongoingForbidden(periods, at(17, 13)))
+        // The prayer underneath is unchanged, so the UI can still tell what the next prayer is.
+        assertEquals(PeriodKind.Asr, DayPeriods.current(periods, at(17, 0))?.kind)
+        assertEquals(PeriodKind.Maghrib, DayPeriods.nextMainPrayer(periods, at(17, 0))?.kind)
+    }
 }

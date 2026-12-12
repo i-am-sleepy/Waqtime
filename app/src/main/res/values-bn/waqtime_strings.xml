@@ -25,4 +25,5 @@
     <string name="wq_share_chooser">নামাজের সময়সূচি শেয়ার করুন</string>
     <string name="wq_tab_prayer_times">নামাজের সময়</string>
     <string name="wq_tab_sahri_iftar">সাহরি ও ইফতার</string>
+    <string name="wq_currently_ongoing">এখন চলছে</string>
 </resources>

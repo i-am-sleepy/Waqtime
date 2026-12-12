@@ -33,7 +33,10 @@ fun CurrentNextPrayerCard(
     modifier: Modifier = Modifier,
     previousIsha: Period? = null,
 ) {
-    val current = DayPeriods.current(periods, now, previousIsha)
+    val forbidden = DayPeriods.ongoingForbidden(periods, now)
+    // A running forbidden time overrides the current prayer, as in the reference app.
+    val current = forbidden ?: DayPeriods.current(periods, now, previousIsha)
+    val isForbidden = forbidden != null
     val next = DayPeriods.nextMainPrayer(periods, now)
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         if (current != null) {
@@ -47,8 +50,8 @@ fun CurrentNextPrayerCard(
             }
             Surface(
                 shape = RoundedCornerShape(24.dp),
-                color = MaterialTheme.colorScheme.primaryContainer,
-                contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                color = if (isForbidden) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.primaryContainer,
+                contentColor = if (isForbidden) MaterialTheme.colorScheme.onErrorContainer else MaterialTheme.colorScheme.onPrimaryContainer,
             ) {
                 Column(
                     Modifier
@@ -57,7 +60,13 @@ fun CurrentNextPrayerCard(
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     Text(
-                        stringResource(if (current.kind.isMainPrayer) R.string.wq_current_prayer else R.string.wq_current_time),
+                        stringResource(
+                            when {
+                                isForbidden -> R.string.wq_currently_ongoing
+                                current.kind.isMainPrayer -> R.string.wq_current_prayer
+                                else -> R.string.wq_current_time
+                            },
+                        ),
                         style = MaterialTheme.typography.titleMedium,
                     )
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {

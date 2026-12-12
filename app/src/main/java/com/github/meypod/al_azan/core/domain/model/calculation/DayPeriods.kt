@@ -109,6 +109,10 @@ object DayPeriods {
         periods.firstOrNull { it.kind.isOnTimeline && it.isOngoing(now) }
             ?: previousIsha?.takeIf { it.isOngoing(now) }
 
+    /** The forbidden-prayer window running at [now], if any. It takes over the "current" display from the prayer it sits inside. */
+    fun ongoingForbidden(periods: List<Period>, now: Instant): Period? =
+        periods.firstOrNull { it.kind.isForbidden && it.isOngoing(now) }
+
     /** The next obligatory prayer that starts after [now]. */
     fun nextMainPrayer(periods: List<Period>, now: Instant): Period? =
         periods.firstOrNull { it.kind.isMainPrayer && it.start > now }

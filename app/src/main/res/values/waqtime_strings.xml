@@ -25,4 +25,5 @@
     <string name="wq_share_chooser">Share prayer times</string>
     <string name="wq_tab_prayer_times">Prayer times</string>
     <string name="wq_tab_sahri_iftar">Sahri &amp; Iftar</string>
+    <string name="wq_currently_ongoing">Currently Ongoing</string>
 </resources>
